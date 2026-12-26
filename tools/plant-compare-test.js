@@ -1,7 +1,8 @@
 import {chromium} from 'playwright-core'
+import {browserPath} from './browser.js'
 import {readFileSync as file} from 'node:fs'
 import assert from 'node:assert/strict'
-const browser=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--no-sandbox']})
+const browser=await chromium.launch({executablePath:browserPath(),args:['--no-sandbox']})
 try{
  const page=await browser.newPage()
  await page.context().setOffline(true)

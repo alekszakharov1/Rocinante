@@ -2,6 +2,7 @@
 // visibility pruning. No test hooks, exposed camera API or server in the tour.
 import {build} from 'esbuild'
 import {chromium} from 'playwright-core'
+import {browserPath} from './browser.js'
 import fs from 'node:fs'
 import path from 'node:path'
 import assert from 'node:assert/strict'
@@ -116,7 +117,7 @@ let source=js.outputFiles[0].text
 for(const [file,mime] of Object.entries({'manifest.json':'application/json','hull.bin':'application/octet-stream','finishes.bin':'application/octet-stream','mark.svg':'image/svg+xml','probes.png':'image/png','light.png':'image/png'})){
  source=source.replaceAll('"/'+file+'"','"data:'+mime+';base64,'+fs.readFileSync(root+'/public/'+file).toString('base64')+'"')
 }
-const browser=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--enable-unsafe-swiftshader','--no-sandbox','--disable-dev-shm-usage']})
+const browser=await chromium.launch({executablePath:browserPath(),args:['--enable-unsafe-swiftshader','--no-sandbox','--disable-dev-shm-usage']})
 try{
  const page=await browser.newPage({viewport:bench?{width:640,height:384}:process.env.DETAIL?{width:1152,height:648}:{width:384,height:216}})
  await page.context().setOffline(true)

@@ -1,5 +1,6 @@
 import {build} from 'esbuild'
 import {chromium} from 'playwright-core'
+import {browserPath} from './browser.js'
 import fs from 'node:fs'
 import {doors} from '../src/privacy.js'
 import {canStand} from '../src/passages.js'
@@ -127,7 +128,7 @@ let source=js.outputFiles[0].text
 for(const [file,mime] of Object.entries({'manifest.json':'application/json','hull.bin':'application/octet-stream','finishes.bin':'application/octet-stream','mark.svg':'image/svg+xml','probes.png':'image/png','light.png':'image/png'})){
  source=source.replaceAll('"/'+file+'"','"data:'+mime+';base64,'+fs.readFileSync(sourceRoot+'/public/'+file).toString('base64')+'"')
 }
-const browser=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--enable-unsafe-swiftshader','--no-sandbox','--disable-dev-shm-usage']})
+const browser=await chromium.launch({executablePath:browserPath(),args:['--enable-unsafe-swiftshader','--no-sandbox','--disable-dev-shm-usage']})
 try{
  const page=await browser.newPage({viewport:motion?{width:440,height:240}:{width:1100,height:600}})
  await page.context().setOffline(true)

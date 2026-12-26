@@ -1,9 +1,10 @@
 import {chromium} from 'playwright-core'
+import {browserPath} from './browser.js'
 import {readFile} from 'node:fs/promises'
 import assert from 'node:assert/strict'
 const version=process.argv[2]||'8.2'
 const previous={'8.2':'8.1','8.3':'8.2','8.4':'8.3','8.5':'8.4','9.0':'8.2','9.0.1':'9.0','9.1.1':'9.0.1','9.1.2':'9.1.1','9.1.4':'9.1.3','10.0':'9.3','10.0.1':'10.0','10.1':'10.0.1','10.1.1':'10.1','10.2':'10.1.1','10.3':'10.2.1','10.4':'10.3','10.5':'10.4','10.6':'10.5','10.8':'10.7','10.9':'10.8'}[version]
-const browser=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--no-sandbox']})
+const browser=await chromium.launch({executablePath:browserPath(),args:['--no-sandbox']})
 try{
  const page=await browser.newPage()
  await page.context().setOffline(true)

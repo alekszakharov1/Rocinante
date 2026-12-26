@@ -1,8 +1,9 @@
 import {chromium} from 'playwright-core'
+import {browserPath} from './browser.js'
 import {readFile,mkdir} from 'node:fs/promises'
 import path from 'node:path'
 import assert from 'node:assert/strict'
-const browser=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--enable-unsafe-swiftshader','--no-sandbox','--disable-dev-shm-usage']})
+const browser=await chromium.launch({executablePath:browserPath(),args:['--enable-unsafe-swiftshader','--no-sandbox','--disable-dev-shm-usage']})
 const host='https://roci.test',base=path.resolve('dist')
 const errors=[]
 try{

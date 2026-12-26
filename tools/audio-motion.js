@@ -1,8 +1,9 @@
 import {controls} from './controls.js'
 import {chromium} from 'playwright-core'
+import {browserPath} from './browser.js'
 import assert from 'node:assert/strict'
 import {readFile} from 'node:fs/promises'
-const browser=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--enable-unsafe-swiftshader','--no-sandbox','--disable-dev-shm-usage']})
+const browser=await chromium.launch({executablePath:browserPath(),args:['--enable-unsafe-swiftshader','--no-sandbox','--disable-dev-shm-usage']})
 try{
  for(const mode of (process.env.CASE?[process.env.CASE]:['legacy','native','failure'])){
   const page=await browser.newPage({viewport:{width:448,height:310}})
