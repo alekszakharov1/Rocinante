@@ -1,0 +1,5208 @@
+{
+ "width": 384,
+ "height": 216,
+ "rows": [
+  {
+   "pose": {
+    "name": "mess_-1_0",
+    "x": 1.7,
+    "y": 1.64,
+    "z": -1.0600000000000003,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 9,
+   "black": 0,
+   "largest": 2,
+   "tri": 84253,
+   "calls": 73
+  },
+  {
+   "pose": {
+    "name": "mess_-1_-0.32",
+    "x": 1.38,
+    "y": 1.64,
+    "z": -1.0600000000000003,
+    "yaw": -2.848405757031911,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 5,
+   "black": 0,
+   "largest": 1,
+   "tri": 66763,
+   "calls": 65
+  },
+  {
+   "pose": {
+    "name": "mess_-1_0.32",
+    "x": 2.02,
+    "y": 1.64,
+    "z": -1.0600000000000003,
+    "yaw": 2.848405757031911,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 12,
+   "black": 0,
+   "largest": 2,
+   "tri": 96470,
+   "calls": 86
+  },
+  {
+   "pose": {
+    "name": "mess_1_0",
+    "x": 1.7,
+    "y": 1.64,
+    "z": 1.0600000000000003,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 125289,
+   "calls": 134
+  },
+  {
+   "pose": {
+    "name": "mess_1_-0.32",
+    "x": 1.38,
+    "y": 1.64,
+    "z": 1.0600000000000003,
+    "yaw": -0.2931868965578822,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 6,
+   "black": 0,
+   "largest": 1,
+   "tri": 113875,
+   "calls": 125
+  },
+  {
+   "pose": {
+    "name": "mess_1_0.32",
+    "x": 2.02,
+    "y": 1.64,
+    "z": 1.0600000000000003,
+    "yaw": 0.2931868965578822,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 142335,
+   "calls": 151
+  },
+  {
+   "pose": {
+    "name": "corridor_-1_0",
+    "x": -0.48,
+    "y": 1.64,
+    "z": -6.740000000000001,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 194762,
+   "calls": 175
+  },
+  {
+   "pose": {
+    "name": "corridor_-1_-0.32",
+    "x": -0.8,
+    "y": 1.64,
+    "z": -6.740000000000001,
+    "yaw": -2.9071769778659826,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 191193,
+   "calls": 167
+  },
+  {
+   "pose": {
+    "name": "corridor_-1_0.32",
+    "x": -0.15999999999999998,
+    "y": 1.64,
+    "z": -6.0600000000000005,
+    "yaw": 2.6901395620372393,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 19,
+   "black": 0,
+   "largest": 4,
+   "tri": 118711,
+   "calls": 108
+  },
+  {
+   "pose": {
+    "name": "corridor_1_0",
+    "x": -0.48,
+    "y": 1.64,
+    "z": -4.34,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 50999,
+   "calls": 45
+  },
+  {
+   "pose": {
+    "name": "corridor_1_-0.32",
+    "x": -0.8,
+    "y": 1.64,
+    "z": -4.34,
+    "yaw": -0.29318689655788216,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 48791,
+   "calls": 45
+  },
+  {
+   "pose": {
+    "name": "corridor_1_0.32",
+    "x": -0.15999999999999998,
+    "y": 1.64,
+    "z": -4.34,
+    "yaw": 0.2931868965578821,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 50775,
+   "calls": 44
+  },
+  {
+   "pose": {
+    "name": "berth_-1_0",
+    "x": -0.7100000000000001,
+    "y": 1.64,
+    "z": -7.8,
+    "yaw": -1.5707963267948966,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 41346,
+   "calls": 31
+  },
+  {
+   "pose": {
+    "name": "berth_-1_-0.32",
+    "x": -0.7100000000000001,
+    "y": 1.64,
+    "z": -8.12,
+    "yaw": -2.0222494183474504,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 128521,
+   "calls": 127
+  },
+  {
+   "pose": {
+    "name": "berth_-1_0.32",
+    "x": -0.7100000000000001,
+    "y": 1.64,
+    "z": -7.4799999999999995,
+    "yaw": -1.119343235242342,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 24835,
+   "calls": 22
+  },
+  {
+   "pose": {
+    "name": "berth_1_0",
+    "x": 0.9300000000000003,
+    "y": 1.64,
+    "z": -7.8,
+    "yaw": 1.5707963267948966,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 39618,
+   "calls": 50
+  },
+  {
+   "pose": {
+    "name": "berth_1_-0.32",
+    "x": 0.9300000000000003,
+    "y": 1.64,
+    "z": -8.12,
+    "yaw": 1.8864119888336623,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 7,
+   "black": 0,
+   "largest": 1,
+   "tri": 80222,
+   "calls": 70
+  },
+  {
+   "pose": {
+    "name": "berth_1_0.32",
+    "x": 0.9300000000000003,
+    "y": 1.64,
+    "z": -7.4799999999999995,
+    "yaw": 1.25518066475613,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 2,
+   "black": 0,
+   "largest": 1,
+   "tri": 28936,
+   "calls": 44
+  },
+  {
+   "pose": {
+    "name": "workshop_-1_0",
+    "x": 1.3877787807814457e-17,
+    "y": -1.5600000000000003,
+    "z": -6.460000000000001,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 3,
+   "black": 0,
+   "largest": 1,
+   "tri": 156354,
+   "calls": 215
+  },
+  {
+   "pose": {
+    "name": "workshop_-1_-0.32",
+    "x": -0.32,
+    "y": -1.5600000000000003,
+    "z": -6.460000000000001,
+    "yaw": -2.848405757031911,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 6,
+   "black": 0,
+   "largest": 1,
+   "tri": 158178,
+   "calls": 216
+  },
+  {
+   "pose": {
+    "name": "workshop_-1_0.32",
+    "x": 0.32,
+    "y": -1.5600000000000003,
+    "z": -6.460000000000001,
+    "yaw": 2.848405757031911,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 6,
+   "black": 0,
+   "largest": 1,
+   "tri": 122369,
+   "calls": 196
+  },
+  {
+   "pose": {
+    "name": "workshop_1_0",
+    "x": 1.3877787807814457e-17,
+    "y": -1.5600000000000003,
+    "z": -4.34,
+    "yaw": 1.3092252648881557e-17,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 39987,
+   "calls": 39
+  },
+  {
+   "pose": {
+    "name": "workshop_1_-0.32",
+    "x": -0.32,
+    "y": -1.5600000000000003,
+    "z": -4.34,
+    "yaw": -0.2931868965578821,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 40200,
+   "calls": 38
+  },
+  {
+   "pose": {
+    "name": "workshop_1_0.32",
+    "x": 0.32,
+    "y": -1.5600000000000003,
+    "z": -4.34,
+    "yaw": 0.2931868965578821,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 40236,
+   "calls": 38
+  },
+  {
+   "pose": {
+    "name": "lock_-1_0",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 2.2299999999999995,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 36597,
+   "calls": 50
+  },
+  {
+   "pose": {
+    "name": "lock_-1_-0.32",
+    "x": 0.9299999999999999,
+    "y": -1.5600000000000003,
+    "z": 2.2299999999999995,
+    "yaw": -2.848405757031911,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 34935,
+   "calls": 45
+  },
+  {
+   "pose": {
+    "name": "lock_-1_0.32",
+    "x": 1.57,
+    "y": -1.5600000000000003,
+    "z": 2.2299999999999995,
+    "yaw": 2.848405757031911,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 38149,
+   "calls": 57
+  },
+  {
+   "pose": {
+    "name": "lock_1_0",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 4.3500000000000005,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 2,
+   "black": 0,
+   "largest": 1,
+   "tri": 151985,
+   "calls": 188
+  },
+  {
+   "pose": {
+    "name": "lock_1_-0.32",
+    "x": 0.9299999999999999,
+    "y": -1.5600000000000003,
+    "z": 4.3500000000000005,
+    "yaw": -0.29318689655788216,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 144303,
+   "calls": 175
+  },
+  {
+   "pose": {
+    "name": "lock_1_0.32",
+    "x": 1.57,
+    "y": -1.5600000000000003,
+    "z": 4.3500000000000005,
+    "yaw": 0.29318689655788216,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 152125,
+   "calls": 204
+  },
+  {
+   "pose": {
+    "name": "suits_-1_0",
+    "x": -1.84,
+    "y": -1.5600000000000003,
+    "z": 2.3099999999999996,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 32402,
+   "calls": 47
+  },
+  {
+   "pose": {
+    "name": "suits_-1_-0.32",
+    "x": -2.16,
+    "y": -1.5600000000000003,
+    "z": 2.3099999999999996,
+    "yaw": -2.825976991551027,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 38017,
+   "calls": 56
+  },
+  {
+   "pose": {
+    "name": "suits_-1_0.32",
+    "x": -1.52,
+    "y": -1.5600000000000003,
+    "z": 2.3099999999999996,
+    "yaw": 2.825976991551027,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 27573,
+   "calls": 34
+  },
+  {
+   "pose": {
+    "name": "suits_1_0",
+    "x": -1.84,
+    "y": -1.5600000000000003,
+    "z": 4.23,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 141284,
+   "calls": 176
+  },
+  {
+   "pose": {
+    "name": "suits_1_-0.32",
+    "x": -2.16,
+    "y": -1.5600000000000003,
+    "z": 4.3100000000000005,
+    "yaw": -0.30400093934014455,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 150876,
+   "calls": 194
+  },
+  {
+   "pose": {
+    "name": "suits_1_0.32",
+    "x": -1.52,
+    "y": -1.5600000000000003,
+    "z": 4.3100000000000005,
+    "yaw": 0.30400093934014455,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 3,
+   "black": 0,
+   "largest": 1,
+   "tri": 132594,
+   "calls": 159
+  },
+  {
+   "pose": {
+    "name": "bay_-1_0",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -5.66,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 7,
+   "black": 0,
+   "largest": 1,
+   "tri": 130624,
+   "calls": 108
+  },
+  {
+   "pose": {
+    "name": "bay_-1_-0.32",
+    "x": -0.56,
+    "y": 4.84,
+    "z": -5.66,
+    "yaw": -2.848405757031911,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 12,
+   "black": 0,
+   "largest": 3,
+   "tri": 128896,
+   "calls": 110
+  },
+  {
+   "pose": {
+    "name": "bay_-1_0.32",
+    "x": 0.08000000000000002,
+    "y": 4.84,
+    "z": -5.66,
+    "yaw": 2.848405757031911,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 13,
+   "black": 0,
+   "largest": 4,
+   "tri": 107927,
+   "calls": 87
+  },
+  {
+   "pose": {
+    "name": "bay_1_0",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -3.539999999999999,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 39099,
+   "calls": 45
+  },
+  {
+   "pose": {
+    "name": "bay_1_-0.32",
+    "x": -0.56,
+    "y": 4.84,
+    "z": -3.539999999999999,
+    "yaw": -0.29318689655788216,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 41137,
+   "calls": 46
+  },
+  {
+   "pose": {
+    "name": "bay_1_0.32",
+    "x": 0.08000000000000002,
+    "y": 4.84,
+    "z": -3.539999999999999,
+    "yaw": 0.2931868965578821,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 18,
+   "black": 0,
+   "largest": 4,
+   "tri": 35593,
+   "calls": 41
+  },
+  {
+   "pose": {
+    "name": "reserve_-1_0",
+    "x": 1.3877787807814457e-17,
+    "y": 4.84,
+    "z": 2.9399999999999995,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 27644,
+   "calls": 20
+  },
+  {
+   "pose": {
+    "name": "reserve_-1_-0.32",
+    "x": -0.32,
+    "y": 4.84,
+    "z": 2.9399999999999995,
+    "yaw": -2.848405757031911,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 2,
+   "black": 0,
+   "largest": 1,
+   "tri": 27883,
+   "calls": 20
+  },
+  {
+   "pose": {
+    "name": "reserve_-1_0.32",
+    "x": 0.32,
+    "y": 4.84,
+    "z": 2.9399999999999995,
+    "yaw": 2.848405757031911,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 27285,
+   "calls": 22
+  },
+  {
+   "pose": {
+    "name": "reserve_1_0",
+    "x": 1.3877787807814457e-17,
+    "y": 4.84,
+    "z": 5.0600000000000005,
+    "yaw": 1.3092252648881557e-17,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 6,
+   "black": 0,
+   "largest": 3,
+   "tri": 150341,
+   "calls": 158
+  },
+  {
+   "pose": {
+    "name": "reserve_1_-0.32",
+    "x": -0.32,
+    "y": 4.84,
+    "z": 5.0600000000000005,
+    "yaw": -0.2931868965578821,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 13,
+   "black": 0,
+   "largest": 5,
+   "tri": 142764,
+   "calls": 155
+  },
+  {
+   "pose": {
+    "name": "reserve_1_0.32",
+    "x": 0.32,
+    "y": 4.84,
+    "z": 5.0600000000000005,
+    "yaw": 0.2931868965578821,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 2,
+   "black": 0,
+   "largest": 1,
+   "tri": 140697,
+   "calls": 154
+  },
+  {
+   "pose": {
+    "name": "storage_-1_0",
+    "x": -2.655,
+    "y": 4.84,
+    "z": -3.2,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 77771,
+   "calls": 59
+  },
+  {
+   "pose": {
+    "name": "storage_-1_-0.32",
+    "x": -2.9749999999999996,
+    "y": 4.84,
+    "z": -3.2,
+    "yaw": -2.848405757031911,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 6,
+   "black": 0,
+   "largest": 4,
+   "tri": 81460,
+   "calls": 64
+  },
+  {
+   "pose": {
+    "name": "storage_-1_0.32",
+    "x": -2.335,
+    "y": 4.84,
+    "z": -3.2,
+    "yaw": 2.848405757031911,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 2,
+   "black": 0,
+   "largest": 1,
+   "tri": 59710,
+   "calls": 44
+  },
+  {
+   "pose": {
+    "name": "storage_1_0",
+    "x": -2.655,
+    "y": 4.84,
+    "z": -1.0799999999999998,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 57135,
+   "calls": 50
+  },
+  {
+   "pose": {
+    "name": "storage_1_-0.32",
+    "x": -2.9749999999999996,
+    "y": 4.84,
+    "z": -1.0799999999999998,
+    "yaw": -0.293186896557882,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 3,
+   "black": 0,
+   "largest": 1,
+   "tri": 74883,
+   "calls": 79
+  },
+  {
+   "pose": {
+    "name": "storage_1_0.32",
+    "x": -2.335,
+    "y": 4.84,
+    "z": -1.0799999999999998,
+    "yaw": 0.293186896557882,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 3,
+   "black": 0,
+   "largest": 1,
+   "tri": 39242,
+   "calls": 43
+  },
+  {
+   "pose": {
+    "name": "triage_-1_0",
+    "x": 0.17999999999999983,
+    "y": 4.84,
+    "z": -0.26999999999999996,
+    "yaw": -1.522054475484965,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 57891,
+   "calls": 50
+  },
+  {
+   "pose": {
+    "name": "triage_-1_-0.32",
+    "x": 0.1399999999999998,
+    "y": 4.84,
+    "z": -0.71,
+    "yaw": -2.006149601947199,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 9,
+   "black": 0,
+   "largest": 1,
+   "tri": 52118,
+   "calls": 39
+  },
+  {
+   "pose": {
+    "name": "triage_-1_0.32",
+    "x": -0.060000000000000275,
+    "y": 4.84,
+    "z": 0.010000000000000009,
+    "yaw": -1.2776094302370145,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 2,
+   "black": 0,
+   "largest": 1,
+   "tri": 72484,
+   "calls": 77
+  },
+  {
+   "pose": {
+    "name": "triage_1_0",
+    "x": 2.0600000000000005,
+    "y": 4.84,
+    "z": -0.31,
+    "yaw": 1.5707963267948966,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 9,
+   "black": 0,
+   "largest": 4,
+   "tri": 66786,
+   "calls": 62
+  },
+  {
+   "pose": {
+    "name": "triage_1_-0.32",
+    "x": 2.0600000000000005,
+    "y": 4.84,
+    "z": -0.5900000000000001,
+    "yaw": 1.8290485466059354,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 3,
+   "black": 0,
+   "largest": 1,
+   "tri": 66467,
+   "calls": 59
+  },
+  {
+   "pose": {
+    "name": "triage_1_0.32",
+    "x": 2.0600000000000005,
+    "y": 4.84,
+    "z": 0.010000000000000009,
+    "yaw": 1.2776094302370145,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 3,
+   "black": 0,
+   "largest": 1,
+   "tri": 66195,
+   "calls": 69
+  },
+  {
+   "pose": {
+    "name": "laundry_-1_0",
+    "x": 2.71,
+    "y": 4.84,
+    "z": -3.37,
+    "yaw": -1.5707963267948966,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 23518,
+   "calls": 25
+  },
+  {
+   "pose": {
+    "name": "laundry_-1_-0.32",
+    "x": 2.71,
+    "y": 4.84,
+    "z": -3.69,
+    "yaw": -1.9789454305499856,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 28001,
+   "calls": 24
+  },
+  {
+   "pose": {
+    "name": "laundry_-1_0.32",
+    "x": 2.71,
+    "y": 4.84,
+    "z": -3.0500000000000003,
+    "yaw": -1.1626472230398077,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 27317,
+   "calls": 25
+  },
+  {
+   "pose": {
+    "name": "laundry_1_0",
+    "x": 4.510000000000001,
+    "y": 4.84,
+    "z": -3.37,
+    "yaw": 1.5707963267948966,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 2,
+   "black": 0,
+   "largest": 1,
+   "tri": 122485,
+   "calls": 111
+  },
+  {
+   "pose": {
+    "name": "laundry_1_-0.32",
+    "x": 4.510000000000001,
+    "y": 4.84,
+    "z": -3.69,
+    "yaw": 1.8639832233527787,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 3,
+   "black": 0,
+   "largest": 1,
+   "tri": 123510,
+   "calls": 111
+  },
+  {
+   "pose": {
+    "name": "laundry_1_0.32",
+    "x": 4.510000000000001,
+    "y": 4.84,
+    "z": -3.13,
+    "yaw": 1.3481353861585315,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 109071,
+   "calls": 102
+  },
+  {
+   "pose": {
+    "name": "sliding0_-1_0",
+    "x": 4.35,
+    "y": 4.84,
+    "z": -5.66,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 7,
+   "black": 0,
+   "largest": 2,
+   "tri": 121968,
+   "calls": 85
+  },
+  {
+   "pose": {
+    "name": "sliding0_-1_-0.32",
+    "x": 4.31,
+    "y": 4.84,
+    "z": -5.66,
+    "yaw": -3.103874701122929,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 2,
+   "black": 0,
+   "largest": 2,
+   "tri": 121023,
+   "calls": 83
+  },
+  {
+   "pose": {
+    "name": "sliding0_-1_0.32",
+    "x": 4.67,
+    "y": 4.84,
+    "z": -5.66,
+    "yaw": 2.848405757031911,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 152341,
+   "calls": 111
+  },
+  {
+   "pose": {
+    "name": "sliding0_1_0",
+    "x": 4.35,
+    "y": 4.84,
+    "z": -3.539999999999999,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 32930,
+   "calls": 29
+  },
+  {
+   "pose": {
+    "name": "sliding0_1_-0.32",
+    "x": 4.029999999999999,
+    "y": 4.84,
+    "z": -3.539999999999999,
+    "yaw": -0.29318689655788227,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 29889,
+   "calls": 25
+  },
+  {
+   "pose": {
+    "name": "sliding0_1_0.32",
+    "x": 4.67,
+    "y": 4.84,
+    "z": -3.539999999999999,
+    "yaw": 0.29318689655788227,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 17,
+   "black": 0,
+   "largest": 1,
+   "tri": 38408,
+   "calls": 38
+  },
+  {
+   "pose": {
+    "name": "sliding1_-1_0",
+    "x": -1.8600000000000003,
+    "y": 4.84,
+    "z": 2.46,
+    "yaw": -1.6172744581458998,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 3,
+   "black": 0,
+   "largest": 1,
+   "tri": 67943,
+   "calls": 57
+  },
+  {
+   "pose": {
+    "name": "sliding1_-1_-0.32",
+    "x": -2.0600000000000005,
+    "y": 4.84,
+    "z": 2.18,
+    "yaw": -1.8639832233527787,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 63592,
+   "calls": 46
+  },
+  {
+   "pose": {
+    "name": "sliding1_-1_0.32",
+    "x": -1.7800000000000002,
+    "y": 4.84,
+    "z": 2.82,
+    "yaw": -1.181479604961756,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 9,
+   "black": 0,
+   "largest": 3,
+   "tri": 101235,
+   "calls": 109
+  },
+  {
+   "pose": {
+    "name": "sliding1_1_0",
+    "x": 0.060000000000000275,
+    "y": 4.84,
+    "z": 2.5,
+    "yaw": 1.5707963267948966,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 39328,
+   "calls": 28
+  },
+  {
+   "pose": {
+    "name": "sliding1_1_-0.32",
+    "x": 0.060000000000000275,
+    "y": 4.84,
+    "z": 2.18,
+    "yaw": 1.8639832233527787,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 2,
+   "black": 0,
+   "largest": 1,
+   "tri": 38601,
+   "calls": 30
+  },
+  {
+   "pose": {
+    "name": "sliding1_1_0.32",
+    "x": 0.060000000000000275,
+    "y": 4.84,
+    "z": 2.82,
+    "yaw": 1.2776094302370147,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 2,
+   "black": 0,
+   "largest": 1,
+   "tri": 44168,
+   "calls": 40
+  },
+  {
+   "pose": {
+    "name": "sliding2_-1_0",
+    "x": -0.060000000000000275,
+    "y": 4.84,
+    "z": 2.5,
+    "yaw": -1.5707963267948966,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 53192,
+   "calls": 31
+  },
+  {
+   "pose": {
+    "name": "sliding2_-1_-0.32",
+    "x": -0.060000000000000275,
+    "y": 4.84,
+    "z": 2.18,
+    "yaw": -1.8639832233527787,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 11,
+   "black": 0,
+   "largest": 1,
+   "tri": 33642,
+   "calls": 31
+  },
+  {
+   "pose": {
+    "name": "sliding2_-1_0.32",
+    "x": -0.060000000000000275,
+    "y": 4.84,
+    "z": 2.82,
+    "yaw": -1.2776094302370147,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 6,
+   "black": 0,
+   "largest": 1,
+   "tri": 66170,
+   "calls": 57
+  },
+  {
+   "pose": {
+    "name": "sliding2_1_0",
+    "x": 1.8600000000000003,
+    "y": 4.84,
+    "z": 2.46,
+    "yaw": 1.6172744581458998,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 52443,
+   "calls": 48
+  },
+  {
+   "pose": {
+    "name": "sliding2_1_-0.32",
+    "x": 2.0600000000000005,
+    "y": 4.84,
+    "z": 2.18,
+    "yaw": 1.8639832233527787,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 48940,
+   "calls": 44
+  },
+  {
+   "pose": {
+    "name": "sliding2_1_0.32",
+    "x": 1.7800000000000002,
+    "y": 4.84,
+    "z": 2.82,
+    "yaw": 1.181479604961756,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 8,
+   "black": 0,
+   "largest": 2,
+   "tri": 85896,
+   "calls": 73
+  },
+  {
+   "pose": {
+    "name": "sliding3_-1_0",
+    "x": 0.59,
+    "y": 1.64,
+    "z": -7.460000000000001,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 5,
+   "black": 0,
+   "largest": 1,
+   "tri": 172022,
+   "calls": 150
+  },
+  {
+   "pose": {
+    "name": "sliding3_-1_-0.32",
+    "x": 0.26999999999999996,
+    "y": 1.64,
+    "z": -7.500000000000001,
+    "yaw": -2.858496868290298,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 173323,
+   "calls": 159
+  },
+  {
+   "pose": {
+    "name": "sliding3_-1_0.32",
+    "x": 0.9099999999999999,
+    "y": 1.64,
+    "z": -7.460000000000001,
+    "yaw": 2.848405757031911,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 8,
+   "black": 0,
+   "largest": 1,
+   "tri": 174798,
+   "calls": 151
+  },
+  {
+   "pose": {
+    "name": "sliding3_1_0",
+    "x": 0.59,
+    "y": 1.64,
+    "z": -4.9799999999999995,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 41233,
+   "calls": 30
+  },
+  {
+   "pose": {
+    "name": "sliding3_1_-0.32",
+    "x": 0.26999999999999996,
+    "y": 1.64,
+    "z": -4.9799999999999995,
+    "yaw": -0.22164956297867747,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 41650,
+   "calls": 35
+  },
+  {
+   "pose": {
+    "name": "sliding3_1_0.32",
+    "x": 0.9099999999999999,
+    "y": 1.64,
+    "z": -4.9799999999999995,
+    "yaw": 0.22164956297867744,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 40046,
+   "calls": 29
+  },
+  {
+   "pose": {
+    "name": "sliding4_-1_0",
+    "x": 0.18999999999999972,
+    "y": 1.64,
+    "z": -5.91,
+    "yaw": -1.5707963267948966,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 5,
+   "black": 0,
+   "largest": 1,
+   "tri": 43619,
+   "calls": 28
+  },
+  {
+   "pose": {
+    "name": "sliding4_-1_-0.32",
+    "x": 0.3899999999999998,
+    "y": 1.64,
+    "z": -6.23,
+    "yaw": -1.927015982191047,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 59460,
+   "calls": 55
+  },
+  {
+   "pose": {
+    "name": "sliding4_-1_0.32",
+    "x": -0.1700000000000006,
+    "y": 1.64,
+    "z": -5.63,
+    "yaw": -1.3761107874109466,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 2,
+   "black": 0,
+   "largest": 1,
+   "tri": 46930,
+   "calls": 38
+  },
+  {
+   "pose": {
+    "name": "sliding4_1_0",
+    "x": 2.3100000000000005,
+    "y": 1.64,
+    "z": -5.91,
+    "yaw": 1.5707963267948966,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 2,
+   "black": 0,
+   "largest": 1,
+   "tri": 60364,
+   "calls": 55
+  },
+  {
+   "pose": {
+    "name": "sliding4_1_-0.32",
+    "x": 2.3100000000000005,
+    "y": 1.64,
+    "z": -6.23,
+    "yaw": 1.8639832233527789,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 77058,
+   "calls": 65
+  },
+  {
+   "pose": {
+    "name": "sliding4_1_0.32",
+    "x": 2.3100000000000005,
+    "y": 1.64,
+    "z": -5.79,
+    "yaw": 1.458068715204519,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 3,
+   "black": 0,
+   "largest": 3,
+   "tri": 60085,
+   "calls": 55
+  },
+  {
+   "pose": {
+    "name": "lift0_-1_0",
+    "x": -0.98,
+    "y": 1.64,
+    "z": -1.11,
+    "yaw": -1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     1,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 108970,
+   "calls": 120
+  },
+  {
+   "pose": {
+    "name": "lift0_-1_0.16",
+    "x": -0.98,
+    "y": 1.64,
+    "z": -0.9500000000000001,
+    "yaw": -1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     1,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 109584,
+   "calls": 117
+  },
+  {
+   "pose": {
+    "name": "lift0_-1_-0.16",
+    "x": -0.98,
+    "y": 1.64,
+    "z": -1.27,
+    "yaw": -1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     1,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 108924,
+   "calls": 123
+  },
+  {
+   "pose": {
+    "name": "lift0_1_0",
+    "x": 0.46,
+    "y": 1.64,
+    "z": -1.11,
+    "yaw": 1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     1,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 107717,
+   "calls": 99
+  },
+  {
+   "pose": {
+    "name": "lift0_1_0.16",
+    "x": 0.46,
+    "y": 1.64,
+    "z": -0.9500000000000001,
+    "yaw": 1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     1,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 107281,
+   "calls": 100
+  },
+  {
+   "pose": {
+    "name": "lift0_1_-0.16",
+    "x": 0.46,
+    "y": 1.64,
+    "z": -1.27,
+    "yaw": 1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     1,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 107184,
+   "calls": 98
+  },
+  {
+   "pose": {
+    "name": "lift1_-1_0",
+    "x": -0.98,
+    "y": -1.5600000000000003,
+    "z": -1.11,
+    "yaw": -1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     1,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 79850,
+   "calls": 102
+  },
+  {
+   "pose": {
+    "name": "lift1_-1_0.16",
+    "x": -0.98,
+    "y": -1.5600000000000003,
+    "z": -0.9500000000000001,
+    "yaw": -1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     1,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 80292,
+   "calls": 100
+  },
+  {
+   "pose": {
+    "name": "lift1_-1_-0.16",
+    "x": -0.98,
+    "y": -1.5600000000000003,
+    "z": -1.27,
+    "yaw": -1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     1,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 78927,
+   "calls": 100
+  },
+  {
+   "pose": {
+    "name": "lift1_1_0",
+    "x": 0.46,
+    "y": -1.5600000000000003,
+    "z": -1.11,
+    "yaw": 1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     1,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 70388,
+   "calls": 86
+  },
+  {
+   "pose": {
+    "name": "lift1_1_0.16",
+    "x": 0.46,
+    "y": -1.5600000000000003,
+    "z": -0.9500000000000001,
+    "yaw": 1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     1,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 70644,
+   "calls": 85
+  },
+  {
+   "pose": {
+    "name": "lift1_1_-0.16",
+    "x": 0.46,
+    "y": -1.5600000000000003,
+    "z": -1.27,
+    "yaw": 1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     1,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 70390,
+   "calls": 89
+  },
+  {
+   "pose": {
+    "name": "lift2_-1_0",
+    "x": -0.98,
+    "y": 4.84,
+    "z": -1.11,
+    "yaw": -1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     1
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 84886,
+   "calls": 100
+  },
+  {
+   "pose": {
+    "name": "lift2_-1_0.16",
+    "x": -0.98,
+    "y": 4.84,
+    "z": -0.9500000000000001,
+    "yaw": -1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     1
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 86944,
+   "calls": 101
+  },
+  {
+   "pose": {
+    "name": "lift2_-1_-0.16",
+    "x": -0.98,
+    "y": 4.84,
+    "z": -1.27,
+    "yaw": -1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     1
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 82586,
+   "calls": 98
+  },
+  {
+   "pose": {
+    "name": "lift2_1_0",
+    "x": 0.46,
+    "y": 4.84,
+    "z": -1.11,
+    "yaw": 1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     1
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 71676,
+   "calls": 76
+  },
+  {
+   "pose": {
+    "name": "lift2_1_0.16",
+    "x": 0.46,
+    "y": 4.84,
+    "z": -0.9500000000000001,
+    "yaw": 1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     1
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 71327,
+   "calls": 76
+  },
+  {
+   "pose": {
+    "name": "lift2_1_-0.16",
+    "x": 0.46,
+    "y": 4.84,
+    "z": -1.27,
+    "yaw": 1.5707963267948966,
+    "pitch": -0.08,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     1
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ],
+    "riding": true
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 71524,
+   "calls": 75
+  },
+  {
+   "pose": {
+    "name": "hatch_-1_1.65",
+    "x": 1.65,
+    "y": 1.64,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": -0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 1,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 74311,
+   "calls": 80
+  },
+  {
+   "pose": {
+    "name": "hatchWindow_-1_1.65",
+    "x": 1.65,
+    "y": 1.64,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": -0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 58724,
+   "calls": 62
+  },
+  {
+   "pose": {
+    "name": "hatch_-1_1.46",
+    "x": 1.46,
+    "y": 1.64,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": -0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 1,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 74514,
+   "calls": 80
+  },
+  {
+   "pose": {
+    "name": "hatchWindow_-1_1.46",
+    "x": 1.46,
+    "y": 1.64,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": -0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 58878,
+   "calls": 62
+  },
+  {
+   "pose": {
+    "name": "hatch_-1_1.84",
+    "x": 1.84,
+    "y": 1.64,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": -0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 1,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 75146,
+   "calls": 81
+  },
+  {
+   "pose": {
+    "name": "hatchWindow_-1_1.84",
+    "x": 1.84,
+    "y": 1.64,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": -0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 59964,
+   "calls": 64
+  },
+  {
+   "pose": {
+    "name": "hatch_1_1.65",
+    "x": 1.65,
+    "y": -1.5600000000000003,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": 0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 1,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 68148,
+   "calls": 98
+  },
+  {
+   "pose": {
+    "name": "hatchWindow_1_1.65",
+    "x": 1.65,
+    "y": -1.5600000000000003,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": 0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 58154,
+   "calls": 77
+  },
+  {
+   "pose": {
+    "name": "hatch_1_1.46",
+    "x": 1.46,
+    "y": -1.5600000000000003,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": 0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 1,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 68452,
+   "calls": 98
+  },
+  {
+   "pose": {
+    "name": "hatchWindow_1_1.46",
+    "x": 1.46,
+    "y": -1.5600000000000003,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": 0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 58497,
+   "calls": 77
+  },
+  {
+   "pose": {
+    "name": "hatch_1_1.84",
+    "x": 1.84,
+    "y": -1.5600000000000003,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": 0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 1,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 73137,
+   "calls": 102
+  },
+  {
+   "pose": {
+    "name": "hatchWindow_1_1.84",
+    "x": 1.84,
+    "y": -1.5600000000000003,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": 0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 58147,
+   "calls": 78
+  },
+  {
+   "pose": {
+    "name": "hatchMid-0.3",
+    "x": 1.65,
+    "y": -0.3,
+    "z": -3.175,
+    "yaw": 0,
+    "pitch": -1.07,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 1,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 53213,
+   "calls": 54
+  },
+  {
+   "pose": {
+    "name": "hatchMid0",
+    "x": 1.65,
+    "y": 0,
+    "z": -3.175,
+    "yaw": 0,
+    "pitch": -1.07,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 1,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 58591,
+   "calls": 64
+  },
+  {
+   "pose": {
+    "name": "hatchMid0.3",
+    "x": 1.65,
+    "y": 0.3,
+    "z": -3.175,
+    "yaw": 0,
+    "pitch": -1.07,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 1,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 62551,
+   "calls": 68
+  },
+  {
+   "pose": {
+    "name": "upperHatch_-1_1.65",
+    "x": 1.65,
+    "y": 4.84,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": -0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 1,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 87025,
+   "calls": 102
+  },
+  {
+   "pose": {
+    "name": "upperHatchWindow_-1_1.65",
+    "x": 1.65,
+    "y": 4.84,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": -0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 75030,
+   "calls": 86
+  },
+  {
+   "pose": {
+    "name": "upperHatch_-1_1.46",
+    "x": 1.46,
+    "y": 4.84,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": -0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 1,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 85214,
+   "calls": 96
+  },
+  {
+   "pose": {
+    "name": "upperHatchWindow_-1_1.46",
+    "x": 1.46,
+    "y": 4.84,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": -0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 74135,
+   "calls": 81
+  },
+  {
+   "pose": {
+    "name": "upperHatch_-1_1.84",
+    "x": 1.84,
+    "y": 4.84,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": -0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 1,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 3,
+   "black": 0,
+   "largest": 1,
+   "tri": 89670,
+   "calls": 100
+  },
+  {
+   "pose": {
+    "name": "upperHatchWindow_-1_1.84",
+    "x": 1.84,
+    "y": 4.84,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": -0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 2,
+   "black": 0,
+   "largest": 1,
+   "tri": 74718,
+   "calls": 82
+  },
+  {
+   "pose": {
+    "name": "upperHatch_1_1.65",
+    "x": 1.65,
+    "y": 1.64,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": 0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 1,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 63894,
+   "calls": 79
+  },
+  {
+   "pose": {
+    "name": "upperHatchWindow_1_1.65",
+    "x": 1.65,
+    "y": 1.64,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": 0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 0,
+   "black": 0,
+   "largest": 0,
+   "tri": 45194,
+   "calls": 56
+  },
+  {
+   "pose": {
+    "name": "upperHatch_1_1.46",
+    "x": 1.46,
+    "y": 1.64,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": 0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 1,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 64213,
+   "calls": 81
+  },
+  {
+   "pose": {
+    "name": "upperHatchWindow_1_1.46",
+    "x": 1.46,
+    "y": 1.64,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": 0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 45593,
+   "calls": 56
+  },
+  {
+   "pose": {
+    "name": "upperHatch_1_1.84",
+    "x": 1.84,
+    "y": 1.64,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": 0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 1,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 2,
+   "black": 0,
+   "largest": 1,
+   "tri": 59500,
+   "calls": 77
+  },
+  {
+   "pose": {
+    "name": "upperHatchWindow_1_1.84",
+    "x": 1.84,
+    "y": 1.64,
+    "z": -2.06,
+    "yaw": 0,
+    "pitch": 0.91,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 3,
+   "black": 0,
+   "largest": 1,
+   "tri": 46079,
+   "calls": 58
+  },
+  {
+   "pose": {
+    "name": "upperHatchMid-0.3",
+    "x": 1.65,
+    "y": 2.9000000000000004,
+    "z": -3.175,
+    "yaw": 0,
+    "pitch": -1.07,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 1,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 68733,
+   "calls": 70
+  },
+  {
+   "pose": {
+    "name": "upperHatchMid0",
+    "x": 1.65,
+    "y": 3.2,
+    "z": -3.175,
+    "yaw": 0,
+    "pitch": -1.07,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 1,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 1,
+   "black": 0,
+   "largest": 1,
+   "tri": 77104,
+   "calls": 77
+  },
+  {
+   "pose": {
+    "name": "upperHatchMid0.3",
+    "x": 1.65,
+    "y": 3.5,
+    "z": -3.175,
+    "yaw": 0,
+    "pitch": -1.07,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 1,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "count": 3,
+   "black": 0,
+   "largest": 1,
+   "tri": 81144,
+   "calls": 80
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env*
+__pycache__/
+rocinante*.html
+public/hull.bin
+public/compare/index.html
+public/compare/8.1/index.html
+public/compare/8.2/index.html

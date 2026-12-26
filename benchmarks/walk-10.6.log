@@ -1,0 +1,64 @@
+[.WebGL-0xb0400409400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0xb0400409400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0xb0400409400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0xb0400409400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+d [ 1.65, 1.648, 4.663 ]
+w [ 1.65, 1.644, -2.27 ]
+a [ -0.48, 1.647, -2.27 ]
+w [ -0.48, 1.651, -5.91 ]
+a [ -1.34, 1.637, -5.91 ]
+linen Бельевой шкаф E
+At locker [ -2.5516018867492676, 1.6517812013626099, -5.909958362579346 ]
+d [ -0.48, 1.652, -5.91 ]
+s [ -0.48, 1.629, -4.9 ]
+s [ -0.48, 1.629, -4.9 ]
+d [ 0.82, 1.636, -4.9 ]
+service3 Привод люка EЗакрыть панель 03-A
+d [ 2.38, 1.628, -4.9 ]
+a [ 0.05, 1.649, -4.9 ]
+s [ 0.05, 1.633, -2.27 ]
+d [ 1.65, 1.651, -2.27 ]
+a [ 0.09, -1.554, -2.063 ]
+w [ 0.09, -1.559, -4.9 ]
+d [ 0.82, -1.562, -4.9 ]
+service4 Привод люка EЗакрыть панель 04-A
+d [ 2.38, -1.572, -4.9 ]
+a [ 0.05, -1.553, -4.9 ]
+s [ 0.05, -1.565, -2.23 ]
+d [ 1.65, -1.548, -2.23 ]
+s [ 1.65, 1.632, 2.4 ]
+Both service bays, linen locker and return OK
+[.WebGL-0x394400186000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x394400186000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x394400186000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x394400186000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[ '4.350', '4.833', '-3.513' ]
+[ '4.350', '4.842', '-4.302' ]
+[ '4.350', '4.828', '-5.482' ]
+[ '4.620', '4.837', '-8.172' ]
+[ '1.649', '4.830', '-2.052' ]
+[ '-0.687', '4.837', '2.507' ]
+[ '0.696', '4.833', '2.507' ]
+[ '0.590', '1.652', '-5.903' ]
+Both heads, wash aisle, shower, five sliding doors and return OK
+[.WebGL-0x3574001f1400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x3574001f1400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x3574001f1400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+galley Камбуз [ 0.87, 1.64, 4.663 ]
+[.WebGL-0x3574001f1400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+table Камбуз [ -0.26599, 1.64252, 2.98299 ]
+coffee Камбуз [ 1.65001, 1.63962, 3.043 ]
+entry Жилая палуба [ -0.24, 4.83162, -3.33 ]
+med Медотсек [ -0.24, 4.85188, -5.18 ]
+pad Медотсек [ -0.71, 4.8371, -6.99 ]
+shaft Лестница [ 1.65, -0.01767, -3.175 ]
+hold Грузовая зона [ 1.65, -1.56, -2.063 ]
+web Грузовая зона [ 0.48, -1.57196, 0.807 ]
+closed Грузовая зона [ 1.25, -1.54802, 1.767 ]
+open Грузовая зона [ 1.25, -1.54802, 1.767 ]
+outer Шлюз [ 1.25, -1.56076, 4.747 ]
+plant Машинная палуба [ 0.6199, -4.74893, -3.51498 ]
+Round trip 03 → 02 → 03 → 04 → airlock → 05 → 04 → 03 OK
+legacy true metres 0.9987950325012207 turn -0.07758763432502747 []
+native true metres 0.997283935546875 turn -0.07749181985855103 []
+failure true metres 0.9995064735412598 turn -0.07763233035802841 []

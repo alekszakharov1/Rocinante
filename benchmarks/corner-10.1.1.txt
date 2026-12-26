@@ -1,0 +1,86 @@
+10.1 panel stationary 0.909 travel 0 px correlation 0.909
+10.1 door stationary -0.034 travel 130 px correlation 0.178
+10.1.1 panel stationary -0.003 travel 125 px correlation 0.744
+10.1.1 door stationary -0.005 travel 178 px correlation 0.918
+8 deck samples, 5 cabinet columns and 84 pipe ends clear.
+170 markings supported. Both galley corners clear.
+Ladder fixed radial clearance 0.500 m
+Lift fixed radial clearance 0.637 m
+Upper ladder fixed radial clearance 0.500 m
+Upper lift fixed radial clearance 0.637 m
+Machinery ladder fixed radial clearance 0.299 m
+8 crates within 1.20 × 0.90 m, clear of shaft
+Crew passage, service bays, furnishings and door states OK
+Deck 02 access, bunks and both shaft landings OK
+5 sliding doors tested from both sides. Shower approach clear.
+8 faceted food labels fit their sleeves
+Airlock leaf and window clear for the full travel, including 3 mm margin.
+Both sides of the double berth and foot clearance OK.
+03 72 routes OK
+04 81 routes OK
+02 121 routes OK
+05 49 routes OK
+Moving car to sill, minimum horizontal gap in mm 13
+[.WebGL-0x248c001e0800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x248c001e0800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x248c001e0800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x248c001e0800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+d [ 1.65, 1.648, 4.663 ]
+w [ 1.65, 1.644, -2.27 ]
+a [ -0.48, 1.647, -2.27 ]
+w [ -0.48, 1.651, -5.91 ]
+a [ -1.34, 1.637, -5.91 ]
+linen Бельевой шкаф E
+At locker [ -2.5516018867492676, 1.6517812013626099, -5.909958362579346 ]
+d [ -0.48, 1.652, -5.91 ]
+s [ -0.48, 1.629, -4.9 ]
+s [ -0.48, 1.629, -4.9 ]
+d [ 0.82, 1.636, -4.9 ]
+drive3 Привод люка EОткрыть панель 03-A
+service3 Привод люка EЗакрыть панель 03-A
+d [ 2.38, 1.628, -4.9 ]
+a [ 0.05, 1.649, -4.9 ]
+s [ 0.05, 1.633, -2.27 ]
+d [ 1.65, 1.651, -2.27 ]
+a [ 0.09, -1.554, -2.063 ]
+w [ 0.09, -1.559, -4.9 ]
+d [ 0.82, -1.562, -4.9 ]
+drive4 Привод люка EОткрыть панель 04-A
+service4 Привод люка EЗакрыть панель 04-A
+d [ 2.38, -1.572, -4.9 ]
+a [ 0.05, -1.553, -4.9 ]
+s [ 0.05, -1.565, -2.23 ]
+d [ 1.65, -1.548, -2.23 ]
+s [ 1.65, 1.632, 2.4 ]
+Both service bays, linen locker and return OK
+[.WebGL-0x2434001ed400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x2434001ed400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x2434001ed400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+galley Камбуз [ 0.87, 1.64, 4.663 ]
+[.WebGL-0x2434001ed400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+table Камбуз [ -0.26599, 1.64252, 2.98299 ]
+coffee Камбуз [ 1.65001, 1.63962, 3.043 ]
+entry Жилая палуба [ -0.24, 4.83162, -3.33 ]
+med Медотсек [ -0.24, 4.85188, -5.18 ]
+pad Медотсек [ -0.71, 4.8371, -6.99 ]
+shaft Лестница [ 1.65, -0.01767, -3.175 ]
+hold Грузовая зона [ 1.65, -1.56, -2.063 ]
+web Грузовая зона [ 0.48, -1.57196, 0.807 ]
+closed Грузовая зона [ 1.25, -1.54802, 1.767 ]
+open Грузовая зона [ 1.25, -1.54802, 1.767 ]
+outer Шлюз [ 1.25, -1.56076, 4.747 ]
+plant Машинная палуба [ 0.6199, -4.74962, -3.51498 ]
+Round trip 03 → 02 → 03 → 04 → airlock → 05 → 04 → 03 OK
+../rocinante-v10.1.1.html (33,231,371 bytes)
+corner 1200698
+reverse 1169285
+logo 1032707
+panel 771293
+moving 792429
+open 761365
+door 1069795
+slide 1057155
+lock 1080486
+All source frames loaded offline. All views, 3 presets, keyboard, mouse, split and viewport checks OK.
+Vite distribution loaded offline, 29 stories and four stops in journal, links OK
+Gallery and report in hosted mode, plan, 1120/390/320 OK

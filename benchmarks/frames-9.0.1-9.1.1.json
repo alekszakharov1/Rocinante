@@ -1,0 +1,2306 @@
+{
+ "browser": "Chromium, SwiftShader, readPixels sync, balanced 640 x 384",
+ "order": [
+  "before = 9.0.1",
+  "final = 9.1.1 before fixing tie-down bend",
+  "measured = 9.1.1",
+  "old = 9.0.1"
+ ],
+ "samples": [
+  {
+   "pose": {
+    "name": "mess0",
+    "x": 1.7,
+    "y": 1.64,
+    "z": 3.9,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 155,
+    "tri": 172600,
+    "ms": 1288.2
+   },
+   "final": {
+    "calls": 155,
+    "tri": 150791,
+    "ms": 1112.1
+   },
+   "measured": {
+    "calls": 155,
+    "tri": 150799,
+    "ms": 1555.4
+   },
+   "old": {
+    "calls": 155,
+    "tri": 172600,
+    "ms": 1194.5
+   }
+  },
+  {
+   "pose": {
+    "name": "mess1",
+    "x": 1.7,
+    "y": 1.64,
+    "z": 3.7199999999999998,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 148,
+    "tri": 175183,
+    "ms": 1110.9
+   },
+   "final": {
+    "calls": 149,
+    "tri": 154640,
+    "ms": 1404.1
+   },
+   "measured": {
+    "calls": 149,
+    "tri": 154648,
+    "ms": 1510.1
+   },
+   "old": {
+    "calls": 148,
+    "tri": 175183,
+    "ms": 1132.7
+   }
+  },
+  {
+   "pose": {
+    "name": "mess2",
+    "x": 1.7,
+    "y": 1.64,
+    "z": 3.54,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 145,
+    "tri": 170995,
+    "ms": 1334.3
+   },
+   "final": {
+    "calls": 147,
+    "tri": 151608,
+    "ms": 1104.4
+   },
+   "measured": {
+    "calls": 147,
+    "tri": 151616,
+    "ms": 1182.3
+   },
+   "old": {
+    "calls": 145,
+    "tri": 170995,
+    "ms": 1310.2
+   }
+  },
+  {
+   "pose": {
+    "name": "mess3",
+    "x": 1.7,
+    "y": 1.64,
+    "z": 3.36,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 146,
+    "tri": 171096,
+    "ms": 1188.6
+   },
+   "final": {
+    "calls": 148,
+    "tri": 148891,
+    "ms": 1257.7
+   },
+   "measured": {
+    "calls": 148,
+    "tri": 148899,
+    "ms": 1107.3
+   },
+   "old": {
+    "calls": 146,
+    "tri": 171096,
+    "ms": 1268.7
+   }
+  },
+  {
+   "pose": {
+    "name": "mess4",
+    "x": 1.7,
+    "y": 1.64,
+    "z": 3.1799999999999997,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 144,
+    "tri": 170378,
+    "ms": 1189.7
+   },
+   "final": {
+    "calls": 144,
+    "tri": 146391,
+    "ms": 1225.6
+   },
+   "measured": {
+    "calls": 144,
+    "tri": 146399,
+    "ms": 1253.8
+   },
+   "old": {
+    "calls": 144,
+    "tri": 170378,
+    "ms": 1176.7
+   }
+  },
+  {
+   "pose": {
+    "name": "mess5",
+    "x": 1.7,
+    "y": 1.64,
+    "z": 3,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 144,
+    "tri": 171388,
+    "ms": 1200.3
+   },
+   "final": {
+    "calls": 144,
+    "tri": 145585,
+    "ms": 1359.3
+   },
+   "measured": {
+    "calls": 144,
+    "tri": 145593,
+    "ms": 1126
+   },
+   "old": {
+    "calls": 144,
+    "tri": 171388,
+    "ms": 1178
+   }
+  },
+  {
+   "pose": {
+    "name": "mess6",
+    "x": 1.7,
+    "y": 1.64,
+    "z": 2.82,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 143,
+    "tri": 167133,
+    "ms": 1604.8
+   },
+   "final": {
+    "calls": 143,
+    "tri": 142551,
+    "ms": 1217.6
+   },
+   "measured": {
+    "calls": 143,
+    "tri": 142559,
+    "ms": 1196.8
+   },
+   "old": {
+    "calls": 143,
+    "tri": 167133,
+    "ms": 1347
+   }
+  },
+  {
+   "pose": {
+    "name": "mess7",
+    "x": 1.7,
+    "y": 1.64,
+    "z": 2.6399999999999997,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 142,
+    "tri": 167063,
+    "ms": 1549.3
+   },
+   "final": {
+    "calls": 143,
+    "tri": 140374,
+    "ms": 1314.6
+   },
+   "measured": {
+    "calls": 143,
+    "tri": 140378,
+    "ms": 1179.2
+   },
+   "old": {
+    "calls": 142,
+    "tri": 167063,
+    "ms": 1442.2
+   }
+  },
+  {
+   "pose": {
+    "name": "mess8",
+    "x": 1.7,
+    "y": 1.64,
+    "z": 2.46,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 143,
+    "tri": 170677,
+    "ms": 1168.9
+   },
+   "final": {
+    "calls": 143,
+    "tri": 141035,
+    "ms": 1373.9
+   },
+   "measured": {
+    "calls": 143,
+    "tri": 141043,
+    "ms": 1163.6
+   },
+   "old": {
+    "calls": 143,
+    "tri": 170677,
+    "ms": 1381.9
+   }
+  },
+  {
+   "pose": {
+    "name": "mess9",
+    "x": 1.7,
+    "y": 1.64,
+    "z": 2.2800000000000002,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 140,
+    "tri": 162478,
+    "ms": 1150
+   },
+   "final": {
+    "calls": 141,
+    "tri": 141279,
+    "ms": 1311.2
+   },
+   "measured": {
+    "calls": 141,
+    "tri": 141263,
+    "ms": 1036.8
+   },
+   "old": {
+    "calls": 140,
+    "tri": 162478,
+    "ms": 1253.9
+   }
+  },
+  {
+   "pose": {
+    "name": "mess10",
+    "x": 1.7,
+    "y": 1.64,
+    "z": 2.1,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 141,
+    "tri": 162513,
+    "ms": 1106.8
+   },
+   "final": {
+    "calls": 142,
+    "tri": 140081,
+    "ms": 1204.2
+   },
+   "measured": {
+    "calls": 142,
+    "tri": 140065,
+    "ms": 1110.9
+   },
+   "old": {
+    "calls": 141,
+    "tri": 162513,
+    "ms": 1404.5
+   }
+  },
+  {
+   "pose": {
+    "name": "mess11",
+    "x": 1.7,
+    "y": 1.64,
+    "z": 1.92,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 138,
+    "tri": 162731,
+    "ms": 1025.1
+   },
+   "final": {
+    "calls": 139,
+    "tri": 139070,
+    "ms": 1125
+   },
+   "measured": {
+    "calls": 139,
+    "tri": 139054,
+    "ms": 1140.7
+   },
+   "old": {
+    "calls": 138,
+    "tri": 162731,
+    "ms": 1322.4
+   }
+  },
+  {
+   "pose": {
+    "name": "mess12",
+    "x": 1.7,
+    "y": 1.64,
+    "z": 1.7399999999999998,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 137,
+    "tri": 165514,
+    "ms": 1092.4
+   },
+   "final": {
+    "calls": 138,
+    "tri": 139759,
+    "ms": 1274.1
+   },
+   "measured": {
+    "calls": 138,
+    "tri": 139743,
+    "ms": 1101.2
+   },
+   "old": {
+    "calls": 137,
+    "tri": 165514,
+    "ms": 1306.8
+   }
+  },
+  {
+   "pose": {
+    "name": "mess13",
+    "x": 1.7,
+    "y": 1.64,
+    "z": 1.56,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 135,
+    "tri": 163870,
+    "ms": 1107.9
+   },
+   "final": {
+    "calls": 136,
+    "tri": 135589,
+    "ms": 1031.2
+   },
+   "measured": {
+    "calls": 136,
+    "tri": 135592,
+    "ms": 1033.9
+   },
+   "old": {
+    "calls": 135,
+    "tri": 163870,
+    "ms": 1314.2
+   }
+  },
+  {
+   "pose": {
+    "name": "mess14",
+    "x": 1.7,
+    "y": 1.64,
+    "z": 1.38,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 0,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 130,
+    "tri": 160813,
+    "ms": 1086.5
+   },
+   "final": {
+    "calls": 131,
+    "tri": 130839,
+    "ms": 1192.3
+   },
+   "measured": {
+    "calls": 131,
+    "tri": 130842,
+    "ms": 1001.4
+   },
+   "old": {
+    "calls": 130,
+    "tri": 160813,
+    "ms": 1201
+   }
+  },
+  {
+   "pose": {
+    "name": "med0",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -2.9,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 45,
+    "tri": 45313,
+    "ms": 590.8
+   },
+   "final": {
+    "calls": 45,
+    "tri": 38572,
+    "ms": 593.3
+   },
+   "measured": {
+    "calls": 45,
+    "tri": 38572,
+    "ms": 576.7
+   },
+   "old": {
+    "calls": 45,
+    "tri": 45313,
+    "ms": 536.7
+   }
+  },
+  {
+   "pose": {
+    "name": "med1",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -3.08,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 44,
+    "tri": 45246,
+    "ms": 505.2
+   },
+   "final": {
+    "calls": 44,
+    "tri": 38125,
+    "ms": 602.1
+   },
+   "measured": {
+    "calls": 44,
+    "tri": 38125,
+    "ms": 409
+   },
+   "old": {
+    "calls": 44,
+    "tri": 45246,
+    "ms": 510.8
+   }
+  },
+  {
+   "pose": {
+    "name": "med2",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -3.26,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 45,
+    "tri": 48211,
+    "ms": 576.1
+   },
+   "final": {
+    "calls": 45,
+    "tri": 40322,
+    "ms": 563
+   },
+   "measured": {
+    "calls": 45,
+    "tri": 40322,
+    "ms": 457
+   },
+   "old": {
+    "calls": 45,
+    "tri": 48211,
+    "ms": 555.6
+   }
+  },
+  {
+   "pose": {
+    "name": "med3",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -3.44,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 45,
+    "tri": 48261,
+    "ms": 503.4
+   },
+   "final": {
+    "calls": 45,
+    "tri": 39443,
+    "ms": 603.3
+   },
+   "measured": {
+    "calls": 45,
+    "tri": 39443,
+    "ms": 424.3
+   },
+   "old": {
+    "calls": 45,
+    "tri": 48261,
+    "ms": 485.8
+   }
+  },
+  {
+   "pose": {
+    "name": "med4",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -3.62,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 44,
+    "tri": 47420,
+    "ms": 470.1
+   },
+   "final": {
+    "calls": 44,
+    "tri": 38764,
+    "ms": 526.7
+   },
+   "measured": {
+    "calls": 44,
+    "tri": 38764,
+    "ms": 398.9
+   },
+   "old": {
+    "calls": 44,
+    "tri": 47420,
+    "ms": 523.7
+   }
+  },
+  {
+   "pose": {
+    "name": "med5",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -3.8,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 42,
+    "tri": 45074,
+    "ms": 418.8
+   },
+   "final": {
+    "calls": 41,
+    "tri": 38021,
+    "ms": 546.4
+   },
+   "measured": {
+    "calls": 41,
+    "tri": 38021,
+    "ms": 466.1
+   },
+   "old": {
+    "calls": 42,
+    "tri": 45074,
+    "ms": 398.1
+   }
+  },
+  {
+   "pose": {
+    "name": "med6",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -3.98,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 41,
+    "tri": 44446,
+    "ms": 470.3
+   },
+   "final": {
+    "calls": 41,
+    "tri": 37381,
+    "ms": 441.5
+   },
+   "measured": {
+    "calls": 41,
+    "tri": 37381,
+    "ms": 370.5
+   },
+   "old": {
+    "calls": 41,
+    "tri": 44446,
+    "ms": 379.2
+   }
+  },
+  {
+   "pose": {
+    "name": "med7",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -4.16,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 41,
+    "tri": 44416,
+    "ms": 418.4
+   },
+   "final": {
+    "calls": 41,
+    "tri": 36284,
+    "ms": 406.9
+   },
+   "measured": {
+    "calls": 41,
+    "tri": 36284,
+    "ms": 415.2
+   },
+   "old": {
+    "calls": 41,
+    "tri": 44416,
+    "ms": 441.9
+   }
+  },
+  {
+   "pose": {
+    "name": "med8",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -4.34,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 40,
+    "tri": 43881,
+    "ms": 325.4
+   },
+   "final": {
+    "calls": 40,
+    "tri": 35231,
+    "ms": 480.9
+   },
+   "measured": {
+    "calls": 40,
+    "tri": 35231,
+    "ms": 312.1
+   },
+   "old": {
+    "calls": 40,
+    "tri": 43881,
+    "ms": 393.8
+   }
+  },
+  {
+   "pose": {
+    "name": "med9",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -4.52,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 38,
+    "tri": 42076,
+    "ms": 399.8
+   },
+   "final": {
+    "calls": 37,
+    "tri": 34407,
+    "ms": 465.1
+   },
+   "measured": {
+    "calls": 37,
+    "tri": 34407,
+    "ms": 367.1
+   },
+   "old": {
+    "calls": 38,
+    "tri": 42076,
+    "ms": 394
+   }
+  },
+  {
+   "pose": {
+    "name": "med10",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -4.699999999999999,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 36,
+    "tri": 40557,
+    "ms": 357.6
+   },
+   "final": {
+    "calls": 36,
+    "tri": 33965,
+    "ms": 420.7
+   },
+   "measured": {
+    "calls": 36,
+    "tri": 33965,
+    "ms": 418.8
+   },
+   "old": {
+    "calls": 36,
+    "tri": 40557,
+    "ms": 372.9
+   }
+  },
+  {
+   "pose": {
+    "name": "med11",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -4.88,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 34,
+    "tri": 39150,
+    "ms": 486.1
+   },
+   "final": {
+    "calls": 34,
+    "tri": 33333,
+    "ms": 402.8
+   },
+   "measured": {
+    "calls": 34,
+    "tri": 33333,
+    "ms": 371.7
+   },
+   "old": {
+    "calls": 34,
+    "tri": 39150,
+    "ms": 319.1
+   }
+  },
+  {
+   "pose": {
+    "name": "med12",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -5.0600000000000005,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 33,
+    "tri": 39160,
+    "ms": 319.6
+   },
+   "final": {
+    "calls": 33,
+    "tri": 32795,
+    "ms": 448.8
+   },
+   "measured": {
+    "calls": 33,
+    "tri": 32795,
+    "ms": 376.5
+   },
+   "old": {
+    "calls": 33,
+    "tri": 39160,
+    "ms": 382.9
+   }
+  },
+  {
+   "pose": {
+    "name": "med13",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -5.24,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 33,
+    "tri": 39370,
+    "ms": 313.7
+   },
+   "final": {
+    "calls": 33,
+    "tri": 31808,
+    "ms": 405.9
+   },
+   "measured": {
+    "calls": 33,
+    "tri": 31808,
+    "ms": 398.9
+   },
+   "old": {
+    "calls": 33,
+    "tri": 39370,
+    "ms": 367.9
+   }
+  },
+  {
+   "pose": {
+    "name": "med14",
+    "x": -0.24,
+    "y": 4.84,
+    "z": -5.42,
+    "yaw": 0,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": -1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 32,
+    "tri": 39236,
+    "ms": 308.3
+   },
+   "final": {
+    "calls": 32,
+    "tri": 30849,
+    "ms": 398.7
+   },
+   "measured": {
+    "calls": 32,
+    "tri": 30849,
+    "ms": 321.7
+   },
+   "old": {
+    "calls": 32,
+    "tri": 39236,
+    "ms": 306.4
+   }
+  },
+  {
+   "pose": {
+    "name": "hold0",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 0.95,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 71,
+    "tri": 61681,
+    "ms": 1014
+   },
+   "final": {
+    "calls": 69,
+    "tri": 44087,
+    "ms": 942.1
+   },
+   "measured": {
+    "calls": 69,
+    "tri": 44096,
+    "ms": 812.3
+   },
+   "old": {
+    "calls": 71,
+    "tri": 61681,
+    "ms": 910.9
+   }
+  },
+  {
+   "pose": {
+    "name": "hold1",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 1.13,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 69,
+    "tri": 61543,
+    "ms": 670.5
+   },
+   "final": {
+    "calls": 65,
+    "tri": 42871,
+    "ms": 743.8
+   },
+   "measured": {
+    "calls": 65,
+    "tri": 42851,
+    "ms": 579.5
+   },
+   "old": {
+    "calls": 69,
+    "tri": 61543,
+    "ms": 667.1
+   }
+  },
+  {
+   "pose": {
+    "name": "hold2",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 1.31,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 68,
+    "tri": 61502,
+    "ms": 686.7
+   },
+   "final": {
+    "calls": 62,
+    "tri": 39709,
+    "ms": 772.8
+   },
+   "measured": {
+    "calls": 62,
+    "tri": 39709,
+    "ms": 565.9
+   },
+   "old": {
+    "calls": 68,
+    "tri": 61502,
+    "ms": 683.1
+   }
+  },
+  {
+   "pose": {
+    "name": "hold3",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 1.49,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 65,
+    "tri": 59200,
+    "ms": 684.6
+   },
+   "final": {
+    "calls": 59,
+    "tri": 37710,
+    "ms": 750.8
+   },
+   "measured": {
+    "calls": 59,
+    "tri": 37672,
+    "ms": 579.6
+   },
+   "old": {
+    "calls": 65,
+    "tri": 59200,
+    "ms": 714.8
+   }
+  },
+  {
+   "pose": {
+    "name": "hold4",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 1.67,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 62,
+    "tri": 51589,
+    "ms": 746.4
+   },
+   "final": {
+    "calls": 57,
+    "tri": 36977,
+    "ms": 785
+   },
+   "measured": {
+    "calls": 57,
+    "tri": 36970,
+    "ms": 584.6
+   },
+   "old": {
+    "calls": 62,
+    "tri": 51589,
+    "ms": 703.3
+   }
+  },
+  {
+   "pose": {
+    "name": "hold5",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 1.8499999999999999,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 59,
+    "tri": 51601,
+    "ms": 714.3
+   },
+   "final": {
+    "calls": 55,
+    "tri": 36443,
+    "ms": 766.3
+   },
+   "measured": {
+    "calls": 55,
+    "tri": 36421,
+    "ms": 549.5
+   },
+   "old": {
+    "calls": 59,
+    "tri": 51601,
+    "ms": 614.1
+   }
+  },
+  {
+   "pose": {
+    "name": "hold6",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 2.0300000000000002,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 53,
+    "tri": 48309,
+    "ms": 891
+   },
+   "final": {
+    "calls": 50,
+    "tri": 35527,
+    "ms": 720.9
+   },
+   "measured": {
+    "calls": 50,
+    "tri": 35504,
+    "ms": 642.2
+   },
+   "old": {
+    "calls": 53,
+    "tri": 48309,
+    "ms": 789.1
+   }
+  },
+  {
+   "pose": {
+    "name": "hold7",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 2.21,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 51,
+    "tri": 48216,
+    "ms": 604.5
+   },
+   "final": {
+    "calls": 50,
+    "tri": 36562,
+    "ms": 752.8
+   },
+   "measured": {
+    "calls": 50,
+    "tri": 36521,
+    "ms": 658
+   },
+   "old": {
+    "calls": 51,
+    "tri": 48216,
+    "ms": 684
+   }
+  },
+  {
+   "pose": {
+    "name": "hold8",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 2.3899999999999997,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 47,
+    "tri": 48105,
+    "ms": 483.4
+   },
+   "final": {
+    "calls": 47,
+    "tri": 35691,
+    "ms": 540.7
+   },
+   "measured": {
+    "calls": 47,
+    "tri": 35664,
+    "ms": 509.1
+   },
+   "old": {
+    "calls": 47,
+    "tri": 48105,
+    "ms": 584.3
+   }
+  },
+  {
+   "pose": {
+    "name": "hold9",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 2.57,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 45,
+    "tri": 48308,
+    "ms": 509.2
+   },
+   "final": {
+    "calls": 45,
+    "tri": 34323,
+    "ms": 600.8
+   },
+   "measured": {
+    "calls": 45,
+    "tri": 34282,
+    "ms": 590.4
+   },
+   "old": {
+    "calls": 45,
+    "tri": 48308,
+    "ms": 589.2
+   }
+  },
+  {
+   "pose": {
+    "name": "hold10",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 2.75,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 43,
+    "tri": 48491,
+    "ms": 479.6
+   },
+   "final": {
+    "calls": 43,
+    "tri": 33088,
+    "ms": 571.5
+   },
+   "measured": {
+    "calls": 43,
+    "tri": 33059,
+    "ms": 508
+   },
+   "old": {
+    "calls": 43,
+    "tri": 48491,
+    "ms": 517.6
+   }
+  },
+  {
+   "pose": {
+    "name": "hold11",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 2.9299999999999997,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 37,
+    "tri": 45372,
+    "ms": 401.8
+   },
+   "final": {
+    "calls": 37,
+    "tri": 32238,
+    "ms": 472.3
+   },
+   "measured": {
+    "calls": 37,
+    "tri": 32253,
+    "ms": 479.2
+   },
+   "old": {
+    "calls": 37,
+    "tri": 45372,
+    "ms": 402.7
+   }
+  },
+  {
+   "pose": {
+    "name": "hold12",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 3.1100000000000003,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 37,
+    "tri": 45319,
+    "ms": 404.9
+   },
+   "final": {
+    "calls": 37,
+    "tri": 31184,
+    "ms": 436.7
+   },
+   "measured": {
+    "calls": 37,
+    "tri": 31195,
+    "ms": 404.9
+   },
+   "old": {
+    "calls": 37,
+    "tri": 45319,
+    "ms": 398.4
+   }
+  },
+  {
+   "pose": {
+    "name": "hold13",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 3.29,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 34,
+    "tri": 44246,
+    "ms": 320.1
+   },
+   "final": {
+    "calls": 34,
+    "tri": 29632,
+    "ms": 405.9
+   },
+   "measured": {
+    "calls": 34,
+    "tri": 29678,
+    "ms": 410.7
+   },
+   "old": {
+    "calls": 34,
+    "tri": 44246,
+    "ms": 358.9
+   }
+  },
+  {
+   "pose": {
+    "name": "hold14",
+    "x": 1.25,
+    "y": -1.5600000000000003,
+    "z": 3.4699999999999998,
+    "yaw": 3.141592653589793,
+    "pitch": -0.12,
+    "door": 1,
+    "privacy": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "platform": 1,
+    "gates": [
+     0,
+     0,
+     0
+    ],
+    "hatch": 0,
+    "upperHatch": 0,
+    "cover": 0,
+    "drive": [
+     0,
+     0
+    ]
+   },
+   "before": {
+    "calls": 31,
+    "tri": 39512,
+    "ms": 386.3
+   },
+   "final": {
+    "calls": 31,
+    "tri": 28772,
+    "ms": 398.4
+   },
+   "measured": {
+    "calls": 31,
+    "tri": 28765,
+    "ms": 401.2
+   },
+   "old": {
+    "calls": 31,
+    "tri": 39512,
+    "ms": 400.2
+   }
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+import {summary} from '../src/meter.js'
+import {begin} from './browser.js'
+import {controls} from './controls.js'
+import assert from 'node:assert/strict'
+assert.deepEqual(summary([60,...Array(18).fill(16),50]),{median:16,p95:50,slow:1})
+const {browser,page}=await begin(850,560)
+try{
+ const {tick}=await controls(page)
+ await tick(16)
+ const click=id=>page.locator('#'+id).click()
+ await click('journal');await page.locator('#motion summary').click()
+ await click('measure')
+ assert(await page.locator('#measureStatus').isVisible())
+ await tick(1600)
+ await page.keyboard.down('ArrowLeft')
+ for(const d of [16,16,16,64,16])await tick(d)
+ await page.keyboard.up('ArrowLeft')
+ await tick(16);await tick(1900)
+ await click('journal')
+ await click('measure')
+ const report=await page.locator('#measureReport').innerText()
+ console.log(report)
+ assert.match(report,/16,0 мс/)
+ assert.match(report,/64,0 мс/)
+ assert.match(report,/1 из 4/)
+ assert(await page.locator("#measure").evaluate(el=>el.clientWidth>=el.scrollWidth&&el.clientHeight>=el.scrollHeight))
+ await page.screenshot({path:'/tmp/meter-result.png'})
+ await click('measure')
+ await page.setViewportSize({width:390,height:844})
+ await page.waitForFunction(()=>document.querySelector('#measureStatus').hidden,null,{polling:100})
+ await click('journal')
+ assert.match(await page.locator('#measureReport').innerText(),/заново/)
+ assert(await page.evaluate(()=>document.querySelector('dialog').scrollWidth<=document.querySelector('dialog').clientWidth))
+ console.log('Meter counts movement, skips pauses, resets on resize.')
+}finally{await browser.close()}

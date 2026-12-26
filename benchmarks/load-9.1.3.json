@@ -1,0 +1,577 @@
+[
+ {
+  "pose": {
+   "name": "freight_case0",
+   "x": 0.41,
+   "y": -1.5600000000000003,
+   "z": 1.4300000000000002,
+   "yaw": 1.5707963267948966,
+   "pitch": -0.62,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": 1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ],
+   "job": {
+    "stage": 2,
+    "drawer": 0
+   }
+  },
+  "tri": 47884,
+  "calls": 68,
+  "ms": 473
+ },
+ {
+  "pose": {
+   "name": "freight_lift0",
+   "x": -0.98,
+   "y": -1.5600000000000003,
+   "z": -1.11,
+   "yaw": -1.7307963267948965,
+   "pitch": -1.28,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": 1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ],
+   "riding": true,
+   "job": {
+    "stage": 6,
+    "drawer": 0
+   }
+  },
+  "tri": 35086,
+  "calls": 39,
+  "ms": 528.6000000014901
+ },
+ {
+  "pose": {
+   "name": "freight_tray0",
+   "x": -3.3,
+   "y": 4.84,
+   "z": -0.733,
+   "yaw": 1.5707963267948966,
+   "pitch": -0.72,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": -1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ],
+   "job": {
+    "stage": 10,
+    "drawer": 1
+   }
+  },
+  "tri": 19319,
+  "calls": 18,
+  "ms": 324.79999999701977
+ },
+ {
+  "pose": {
+   "name": "freight_case1",
+   "x": 0.41,
+   "y": -1.5600000000000003,
+   "z": 1.51,
+   "yaw": 1.5707963267948966,
+   "pitch": -0.62,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": 1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ],
+   "job": {
+    "stage": 2,
+    "drawer": 0
+   }
+  },
+  "tri": 47949,
+  "calls": 69,
+  "ms": 468.6000000014901
+ },
+ {
+  "pose": {
+   "name": "freight_lift1",
+   "x": -0.98,
+   "y": -1.5600000000000003,
+   "z": -1.11,
+   "yaw": -1.6507963267948966,
+   "pitch": -1.28,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": 1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ],
+   "riding": true,
+   "job": {
+    "stage": 6,
+    "drawer": 0
+   }
+  },
+  "tri": 34429,
+  "calls": 36,
+  "ms": 398.30000000447035
+ },
+ {
+  "pose": {
+   "name": "freight_tray1",
+   "x": -3.3,
+   "y": 4.84,
+   "z": -0.6529999999999999,
+   "yaw": 1.5707963267948966,
+   "pitch": -0.72,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": -1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ],
+   "job": {
+    "stage": 10,
+    "drawer": 1
+   }
+  },
+  "tri": 19153,
+  "calls": 17,
+  "ms": 294.59999999403954
+ },
+ {
+  "pose": {
+   "name": "freight_case2",
+   "x": 0.41,
+   "y": -1.5600000000000003,
+   "z": 1.59,
+   "yaw": 1.5707963267948966,
+   "pitch": -0.62,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": 1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ],
+   "job": {
+    "stage": 2,
+    "drawer": 0
+   }
+  },
+  "tri": 47998,
+  "calls": 69,
+  "ms": 500.79999999701977
+ },
+ {
+  "pose": {
+   "name": "freight_lift2",
+   "x": -0.98,
+   "y": -1.5600000000000003,
+   "z": -1.11,
+   "yaw": -1.5707963267948966,
+   "pitch": -1.28,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": 1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ],
+   "riding": true,
+   "job": {
+    "stage": 6,
+    "drawer": 0
+   }
+  },
+  "tri": 34163,
+  "calls": 35,
+  "ms": 362.5
+ },
+ {
+  "pose": {
+   "name": "freight_tray2",
+   "x": -3.3,
+   "y": 4.84,
+   "z": -0.573,
+   "yaw": 1.5707963267948966,
+   "pitch": -0.72,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": -1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ],
+   "job": {
+    "stage": 10,
+    "drawer": 1
+   }
+  },
+  "tri": 19347,
+  "calls": 17,
+  "ms": 298.8999999985099
+ },
+ {
+  "pose": {
+   "name": "freight_case3",
+   "x": 0.41,
+   "y": -1.5600000000000003,
+   "z": 1.6700000000000002,
+   "yaw": 1.5707963267948966,
+   "pitch": -0.62,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": 1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ],
+   "job": {
+    "stage": 2,
+    "drawer": 0
+   }
+  },
+  "tri": 46256,
+  "calls": 68,
+  "ms": 439.8999999985099
+ },
+ {
+  "pose": {
+   "name": "freight_lift3",
+   "x": -0.98,
+   "y": -1.5600000000000003,
+   "z": -1.11,
+   "yaw": -1.4907963267948965,
+   "pitch": -1.28,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": 1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ],
+   "riding": true,
+   "job": {
+    "stage": 6,
+    "drawer": 0
+   }
+  },
+  "tri": 33809,
+  "calls": 33,
+  "ms": 485.80000000447035
+ },
+ {
+  "pose": {
+   "name": "freight_tray3",
+   "x": -3.3,
+   "y": 4.84,
+   "z": -0.49299999999999994,
+   "yaw": 1.5707963267948966,
+   "pitch": -0.72,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": -1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ],
+   "job": {
+    "stage": 10,
+    "drawer": 1
+   }
+  },
+  "tri": 19347,
+  "calls": 17,
+  "ms": 356
+ },
+ {
+  "pose": {
+   "name": "freight_case4",
+   "x": 0.41,
+   "y": -1.5600000000000003,
+   "z": 1.75,
+   "yaw": 1.5707963267948966,
+   "pitch": -0.62,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": 1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ],
+   "job": {
+    "stage": 2,
+    "drawer": 0
+   }
+  },
+  "tri": 46257,
+  "calls": 68,
+  "ms": 499.20000000298023
+ },
+ {
+  "pose": {
+   "name": "freight_lift4",
+   "x": -0.98,
+   "y": -1.5600000000000003,
+   "z": -1.11,
+   "yaw": -1.4107963267948966,
+   "pitch": -1.28,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": 1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ],
+   "riding": true,
+   "job": {
+    "stage": 6,
+    "drawer": 0
+   }
+  },
+  "tri": 33823,
+  "calls": 34,
+  "ms": 337.6000000014901
+ },
+ {
+  "pose": {
+   "name": "freight_tray4",
+   "x": -3.3,
+   "y": 4.84,
+   "z": -0.4129999999999999,
+   "yaw": 1.5707963267948966,
+   "pitch": -0.72,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": -1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ],
+   "job": {
+    "stage": 10,
+    "drawer": 1
+   }
+  },
+  "tri": 19648,
+  "calls": 17,
+  "ms": 338.19999999552965
+ }
+]

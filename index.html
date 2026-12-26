@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#11181f">
+  <title>Росинант · Прогулка по кораблю</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="route" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m16 7-2.2 6.5L8 17l2.2-6.5Z"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+    <symbol id="muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z M16 10l5 5m0-5-5 5"/></symbol>
+    <symbol id="audio" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z M16 9q3 3 0 6m3-9q6 6 0 12"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="shrink" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/></symbol>
+    <symbol id="mouse" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></symbol>
+  </svg>
+  <canvas id="view" tabindex="0" aria-label="Прогулка по Росинанту"></canvas>
+  <div class="edges"></div>
+  <header>
+    <div class="brand"><img src="/mark.svg" alt=""><div><h1>РОСИНАНТ</h1><div class="location"><span id="level">ПАЛУБА 03</span><i></i><span id="area">Камбуз</span></div></div></div>
+    <nav>
+      <button id="tour" title="Экскурсия (G)" aria-pressed="false"><svg><use href="#route"/></svg>Экскурсия<kbd>G</kbd></button>
+      <button id="map" aria-label="Карта палуб (M)" title="Карта палуб (M)"><svg viewBox="0 0 24 24"><path d="M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3z M9 2v17m6-14v17"/></svg>Карта<kbd>M</kbd></button>
+      <button id="lamp" aria-keyshortcuts="L" title="Сменить освещение (L)" aria-label="Сменить освещение"><svg viewBox="0 0 24 24" stroke-linecap="round"><path d="M9 18h6m-5 3h4M9 15c0-3-3-3-3-7a6 6 0 0 1 12 0c0 4-3 4-3 7Z"/></svg></button>
+      <button id="sound" title="Включить звук" aria-label="Включить звук"><svg><use href="#muted"/></svg></button>
+      <button id="journal"><svg><use href="#book"/></svg>Журнал</button>
+    </nav>
+  </header>
+  <output id="lightStatus" hidden></output>
+  <span id="measureStatus" hidden></span>
+  <aside id="story" hidden aria-label="Экскурсия">
+    <div class="story-tools">
+      <small></small>
+      <button id="voice" hidden title="Озвучка (V)" aria-label="Включить озвучку" aria-pressed="false"><svg><use href="#audio"/></svg></button>
+      <button id="hideStory" title="Завершить экскурсию (G)" aria-label="Завершить экскурсию">×</button>
+    </div>
+    <div aria-live="polite"><h2></h2><p></p><footer></footer></div>
+    <button class="cargoLink" id="fromStory">Путь груза от шлюза <kbd>C</kbd></button>
+  </aside>
+  <aside id="freight" hidden aria-label="Путь груза">
+    <div class="story-tools"><small></small><button id="leaveJob" title="Завершить маршрут" aria-label="Завершить маршрут">×</button></div>
+    <div class="track"><div></div></div>
+    <div aria-live="polite"><h2></h2><p></p><footer></footer></div>
+    <button class="cargoLink" id="jobMap"></button>
+  </aside>
+  <div class="aim"></div>
+  <div id="action" hidden></div>
+  <div class="controls">
+    <div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> <span>Ходьба</span></div>
+    <div><svg><use href="#mouse"/></svg><span>Клик для обзора</span></div>
+    <div><kbd>E</kbd><span>Действие</span></div>
+    <div><kbd>Esc</kbd><span>Курсор</span></div>
+  </div>
+  <button id="optic" title="Приблизить · Z" aria-label="Приблизить" aria-keyshortcuts="Z" aria-pressed="false">
+    <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6M7 10h6"/><path class="plus" d="M10 7v6"/></svg>
+    <span>Z</span>
+  </button>
+  <button id="full" aria-label="На весь экран" title="На весь экран"><svg><use href="#expand"/></svg></button>
+  <div id="touch"><button data-key="KeyW">↑</button><button data-key="KeyA">←</button><button data-key="KeyS">↓</button><button data-key="KeyD">→</button></div>
+  <dialog>
+    <button id="close" aria-label="Закрыть"><svg><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+    <small>РОСИНАНТ &nbsp; / &nbsp; 02 — 05 &nbsp; / &nbsp; 11.3</small>
+    <h2>Бортовой журнал</h2>
+    <p>В камбузе повернитесь к шкафам SUPPLY, отступите на метр и нажмите E. Для нижнего ящика посмотрите вниз. У труб на палубах 03 и 04 откройте панели 03-S2 и 04-P1. Повторное нажатие закрывает отсек. При уходе крышка фиксируется автоматически.</p>
+    <details id="itinerary"><summary>Как обойти четыре палубы</summary>
+      <p>Включите рассказы клавишей G. На карте M выберите точку, чтобы увидеть путь на текущей палубе.</p>
+      <ol>
+        <li><b>03 · Камбуз.</b> Обойдите стол справа и пройдите под вывеской HAB / CARGO. За проёмом слева будет лифт.</li>
+        <li><b>02 · Медотсек.</b> Вызовите лифт клавишей E и выберите 2. Найдите MED BAY. После осмотра вернитесь к лифту и выберите 4.</li>
+        <li><b>04 · Трюм.</b> Сначала идите к AIRLOCK. У внутренней двери нажмите E для проверки давления и ещё раз для открытия. Вернитесь мимо груза к проёму WORKSHOP.</li>
+        <li><b>05 · Машинная палуба.</b> Слева от крышки в полу мастерской дважды нажмите E. Осмотрите контуры охлаждения и щит. Возвращайтесь тем же трапом, затем на лифте до 03.</li>
+      </ol>
+      <p>H убирает интерфейс. Отдельный маршрут «Путь груза» по клавише C начнётся в шлюзе. Повторное нажатие C прерывает доставку.</p>
+    </details>
+    <div class="quality">
+      <label for="lighting">Освещение <kbd>L</kbd></label>
+      <select id="lighting" aria-describedby="lightNote">
+        <option value="day">Рабочее</option>
+        <option value="duty">Дежурное</option>
+        <option value="night">Ночное</option>
+      </select>
+    </div>
+    <p id="lightNote">В пути нажмите L или значок лампы. Ночью верхний свет приглушён, у трапа и в медотсеке остаются включённые лампы.</p>
+    <div class="quality">
+      <label for="quality">Качество графики</label>
+      <select id="quality" aria-describedby="qualityNote">
+        <option value="fast">Быстро</option>
+        <option selected value="balanced">Баланс</option>
+        <option value="high">Высокое</option>
+      </select>
+    </div>
+    <p id="qualityNote"></p>
+    <div class="quality">
+      <label for="sense">Чувствительность мыши</label>
+      <output for="sense" id="senseValue">100 %</output>
+    </div>
+    <input id="sense" type="range" min="25" max="200" value="100" step="5">
+    <p>У коек на палубе 03 посмотрите на ремни. Под тягой они прижимают одеяло к матрасу. При выключенных двигателях они удержат постель на месте. Форму креплений и покрой обивки мы выбрали для этой реконструкции.</p>
+    <p>Подойдите к столу в камбузе и посмотрите вниз на его опору. На стыке с основанием виден сварной шов. Шлифовка стали, плетение ткани и следы износа придуманы для этой реконструкции.</p>
+    <p><b>Осмотр деталей.</b> Нажмите Z или кнопку с лупой для трёхкратного приближения. Колесо мыши меняет масштаб от 1× до 4×. Повторное нажатие Z или шаг вернёт обычный обзор.</p>
+    <p>H скрывает интерфейс для осмотра. Вернуть его можно клавишами H или Esc. Звук включается кнопкой динамика. В наушниках легче определить положение вентиляции, лифта и насоса охлаждения.</p>
+    <details id="motion">
+      <summary>Проверить плавность</summary>
+      <p>Пройдите по кораблю и поверните камеру. Замер займёт 60 секунд движения. Остановки и время в меню не учитываются. Результат останется здесь до перезагрузки.</p>
+      <button id="measure">Начать замер</button>
+      <output id="measureReport" aria-live="polite"></output>
+    </details>
+    <h3>Путь груза</h3>
+    <p>Авторская реконструкция · 3–5 минут. Начните у шлюза на 04 и доставьте медицинский кофр на 02. Клавиша C запускает маршрут или завершает его на месте. Во время перехода дождитесь остановки.</p>
+    <button class="cargoLink" id="freightStart">Начать у шлюза <kbd>C</kbd></button>
+    <h3>Экскурсия</h3>
+    <p>На карте (M) выберите отсек. Оранжевая линия ведёт к месту, где можно встать. На другой палубе путь начинается у трапа.</p>
+    <p>Кнопка «Экскурсия» или G включает и скрывает рассказы. Они меняются по пути. Если в браузере есть русский голос, кнопка динамика в рассказе или клавиша V включает чтение вслух.</p>
+    <div id="progress"></div>
+    <button class="cargoLink" id="resume" hidden></button>
+    <details id="stories"><summary>Все рассказы экскурсии</summary></details>
+    <h3>Под мастерской</h3>
+    <p>На 04 пройдите через проём WORKSHOP. Справа в полу видна крышка 05 / PLANT. Встаньте рядом со стороны прохода и дважды нажмите E. На 05 включите экскурсию клавишей G. Назад ведёт тот же трап. В «Войне Калибана» Холден выбирает в лифте машинную палубу. В туре лифт обслуживает только 02–04. На 05 показана площадка у трапа, остальная часть машинного отсека за переборкой недоступна.</p>
+    <p>Размер технического отсека 4,70 × 7,40 м, высота до потолочных кассет 2,80 м. Трап выходит на площадку обслуживания. Переборка за ней закрыта. Номера палуб, размеры, компоновка и показания приборов придуманы для этой реконструкции.</p>
+    <h3>Санитарный блок и каюты</h3>
+    <p>Поднимитесь на 02 по трапу и поверните направо. За жёлтым ограждением начинается прачечная. Дверь HEAD 02 ведёт к умывальнику, гальюну и душу. Двери трёх кают и обоих гальюнов открываются и закрываются клавишей E или нажатием на подсказку. Сойдите с порога, чтобы закрыть дверь.</p>
+    <h3>Маршрут</h3>
+    <p>Пройдите справа от стола под табличкой «HAB / CARGO». Слева за проёмом находится лифт. Встаньте перед его дверями и нажмите E. Выберите палубу кнопкой или клавишей 2, 3, 4. Дальше за лифтом виден вход CREW / 03. В коридоре налево находится бельевой шкаф, направо — каюта и гальюн.</p>
+    <p>На 03 у трапа нажмите E для проверки давления, затем 2 для подъёма на 02. Через MED BAY вы попадёте в медотсек. По другую сторону лифта расположены каюты Амоса и Алекса, за ними — две запасные койки. Клавиша M открывает карту. Нажмите на название, чтобы найти отсек на плане.</p>
+    <p>За стенкой трапа на 03 и 04 есть доступ к приводу люка. Повернитесь к панели 03-A или 04-A и нажмите E.</p>
+    <p>Если хотите спуститься по трапу, у жёлтых поручней нажмите E для проверки давления. Когда увидите ΔP 0,0 кПа, снова нажмите E для спуска. Крышка закроется за вами. Внизу обойдите лестницу со стороны контейнеров и пройдите в мастерскую WORKSHOP. На обратном пути к шлюзу у левой стены повернитесь к крышке 04-B и нажмите E. Дверь AIRLOCK откройте двумя нажатиями E. Рядом с ней находятся шкафы EVA / SUITS.</p>
+    <p>Щёлкните по отсеку один раз и двигайте мышью. Esc освобождает курсор. Если браузер запрещает захват мыши, у края окна поворот продолжится сам. Для остановки отведите мышь от края. Вместо E можно нажимать на подсказку. Внешний люк заблокирован.</p>
+    <h3>По книгам</h3>
+    <p>«Росинант» — бывший марсианский военный корабль «Тачи». Его основная команда — Холден, Наоми, Амос и Алекс. Холден любит кофе, поэтому на камбузе особое место занимает кофеварка.</p>
+    <p>Под тягой экипаж ощущает вес. Палубы расположены одна над другой, вниз по лестнице — к двигателю.</p>
+    <p>В «Войне Калибана» (гл. 2) описаны лифт у трапа и мастерская над машинным залом. В «Вратах Абаддона» (гл. 1 и 10) упомянуты перегородка в каюте Холдена и Наоми и два жилых уровня. В «Пожаре Сиболы» (гл. 7) Холден проходит через мастерскую к реакторному залу.</p>
+    <h3>В этой реконструкции</h3>
+    <p>Личные вещи придуманы для тура. У экрана Амоса закреплены щупы, у Алекса — полётные карточки. На доске в общей каюте осталась открытка с видом сада.</p>
+    <p>В этой реконструкции двери кают и гальюнов уходят в карманы перегородок. На 02 под створки отведено по 39 см с каждой стороны проёма шириной 75 см. В смотровой к креслу можно подойти сбоку. В трюме под потолком можно увидеть подвесы коммуникаций.</p>
+    <p>Шкалы приводов 03-A и 04-A показывают условные значения в покое. Их устройство и отделку палуб мы придумали для тура.</p>
+    <p>На карте M откройте «Сети». Выберите палубу и узел, затем нажмите «Маршрут к узлу». Синие метки L–01 и L–02 обозначают подачу и возврат теплоносителя, оранжевая BUS B — питание, зелёная F–05 — очистку воздуха. Назначение линий и их скрытая разводка придуманы для тура.</p>
+    <p>Нумерация линий L–01 … L–07 и устройство хомутов в сервисных нишах — наши инженерные решения. Открытки в каюте Холдена и Наоми, карта долин Маринер на столе Алекса и история ремонта ящика S–04 придуманы для экскурсии.</p>
+    <p>Маршрут кофра М-02, площадка обслуживания на 05, оба гальюна, прачечная, душевая, расположение лазарета на 02, два диагностических места, каюты Амоса и Алекса, их личные вещи, вид на Марс, обстановка мастерской, соседство и номера палуб, размеры помещений, спальные ниши, эмблема и отделка придуманы для тура. Высота глаз — 1,64 м, шаг между палубами — 3,2 м.</p>
+    <p>Контейнеры закреплены у грузовых направляющих. На 02 над люком припаркована таль для сумок. Жёлтые поручни помогают при выключенной тяге. Серые сервисные крышки открывают доступ к трубам и кабелям.
+    </p><h3>Инженерные ориентиры</h3>
+    <p>На карте M откройте «Высоты». Пол камбуза принят за ноль, шаг палуб 3,20 м. Показана наиболее частая высота над проходами. Остаток до следующего пола включает обшивку, силовой набор и пространство для коммуникаций. Над палубой 02 перекрытие не оценивалось.</p>
+    <p>Зона движения показывает, где может находиться центр тела при радиусе 23,6 см и открытых дверях. Высоты рассчитаны от уровня пола модели. В люках и у подвижных створок схема не гарантирует свободный проход.</p>
+    <p>Проходы, крепления, обзор через люки и контроль давления спроектированы с опорой на NASA-STD-3001, том 2, §§ 7.6.1.5, 8.3–8.5. В туре четыре палубы и шлюз уже под одинаковым давлением. Перепад и работу запоров показываем условно.</p>
+    <p>Полоса разгрузки от шлюза до площадки перед лифтом рассчитана на ящик 1,20 × 0,90 м. Между косяками лифта около 96 см. Для доставки наверх экипаж может разделить груз на сумки.</p>
+    <p id="revisions" hidden>Сравнить с предыдущими версиями<br><a href="./compare/11.0/" target="_blank" rel="noopener">11.0 · Свет, техника и каюты</a><br><a href="./compare/10.9/" target="_blank" rel="noopener">10.9 · Обивка и постель</a><a href="./compare/10.8/" target="_blank" rel="noopener">10.8 · Фактура</a><a href="./compare/10.7/" target="_blank" rel="noopener">10.7 · Осмотр</a><a href="./compare/8.3/" target="_blank" rel="noopener">8.3</a><a href="./compare/8.4/" target="_blank" rel="noopener">8.4</a><a href="./compare/8.5/" target="_blank" rel="noopener">8.5</a><a href="./compare/9.0/" target="_blank" rel="noopener">8.2 → 9.0 ↗</a><a href="./compare/9.0.1/" target="_blank" rel="noopener">9.0.1 · Исправления</a><a href="./compare/9.1.1/" target="_blank" rel="noopener">9.1.1 · Стыки</a><a href="./compare/9.1.2/" target="_blank" rel="noopener">9.1.2 · Свет и материалы</a><a href="./compare/9.1.3/" target="_blank" rel="noopener">9.1.3 · Путь груза</a><a href="./compare/9.1.4/" target="_blank" rel="noopener">9.1.4 · Осмотр</a><a href="./compare/9.2/" target="_blank" rel="noopener">9.2 · План 05</a><a href="./compare/9.3/" target="_blank" rel="noopener">9.3 · Машинная палуба</a><a href="./compare/10.0/" target="_blank" rel="noopener">10.0 · Четыре палубы</a><a href="./compare/10.0/plan.pdf" target="_blank" rel="noopener">Планы палуб</a><a href="./compare/10.0/report.html" target="_blank" rel="noopener">Отчёт 10.0</a><a href="./compare/10.0.1/" target="_blank" rel="noopener">10.0.1 · Свет у труб и шкафов</a><a href="./compare/10.1/" target="_blank" rel="noopener">10.1 · Материалы интерьера</a><a href="./compare/10.1.1/" target="_blank" rel="noopener">10.1.1 · Камбуз и двери</a><a href="./compare/10.2/" target="_blank" rel="noopener">10.2 · Освещение</a><a href="./compare/10.3/" target="_blank" rel="noopener">10.3 · Жизнь экипажа</a><a href="./compare/10.4/" target="_blank" rel="noopener">10.4 · Свет и материалы</a><a href="./compare/10.5/" target="_blank" rel="noopener">10.5 · Панели и коммуникации</a><a href="./compare/10.6/" target="_blank" rel="noopener">10.6 · Инженерный аудит</a></p>
+    <footer>Авторская реконструкция по романам Джеймса С. А. Кори из цикла The Expanse. Расположение шкафчиков также вдохновлено «Восстанием Персеполиса», гл. 11.</footer>
+  </dialog>
+  <dialog id="liftMenu" aria-labelledby="liftTitle">
+    <button class="dismiss" aria-label="Закрыть">×</button><small>ПОДЪЁМНАЯ ПЛАТФОРМА</small>
+    <h2 id="liftTitle">Куда едем?</h2><div id="floors"></div>
+    <p>Выберите палубу мышью или клавишей 2, 3, 4.</p>
+  </dialog>
+  <dialog id="mapMenu" aria-label="Карта палуб">
+    <button class="dismiss" aria-label="Закрыть">×</button>
+    <div class="plans">
+      <canvas id="plan" width="972" height="1530" aria-label="Светлые области показывают проходы. Стрелка показывает вашу позицию и направление взгляда."></canvas>
+      <div><div class="planTop"><small>КАРТА</small><button id="wiring" aria-pressed="false">Сети</button><button id="survey" aria-pressed="false">Высоты</button></div><div id="decks"></div><h2 id="mapTitle"></h2>
+      <section id="network" hidden>
+      <div id="networks"></div><strong id="netCode"></strong>
+      <p id="netDescription"></p><div id="branches"></div>
+      <p id="component" aria-live="polite"></p>
+      <button id="inspect">Маршрут к узлу →</button>
+      <p class="mapHint">Стрелки показывают связь с соседними палубами. Пунктир — условная трасса за обшивкой. Схема авторская.</p>
+      </section><section id="metrics" hidden>
+      <small>↑ НОС · ОТМЕТКИ ПОЛА</small>
+      <div id="levels"></div>
+      <div class="measureRow"><span>Типичная высота</span><strong id="typical"></strong></div>
+      <div class="measureRow"><span>Зона движения</span><strong id="walkArea"></strong></div>
+      <p id="buildUp"></p>
+      <div class="bands"><span>&lt; 2,30</span><span>2,30–2,64</span><span>≥ 2,65 м</span></div>
+      <output id="reading" aria-live="polite"></output>
+      <button id="low">Показать минимум</button>
+      <p>Нажмите на цветной участок. Шаг замеров 10 см. Учтены неподвижные детали над уровнем глаз. Серые зоны без замеров.</p>
+      </section><p id="here"></p><div id="legend"></div>
+      <p class="mapHint" id="routeNote" aria-live="polite"></p></div>
+    </div>
+  </dialog>
+  <div id="loading"><img src="/mark.svg" alt=""><span>Подготовка палуб…</span></div>
+  <script type="module" src="/src/main.js"></script>
+</body></html>

@@ -1,0 +1,46 @@
+../rocinante-v10.1.html (33,270,055 bytes)
+All source frames loaded offline. All views, 3 presets, keyboard, mouse, split and viewport checks OK.
+Vite distribution loaded offline, 29 stories and four stops in journal, links OK
+Gallery and report in hosted mode, plan, 1120/390/320 OK
+[.WebGL-0x22a4001e5400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x22a4001e5400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x22a4001e5400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+galley Камбуз [ 0.87, 1.64, 4.663 ]
+[.WebGL-0x22a4001e5400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+table Камбуз [ -0.26599, 1.64252, 2.98299 ]
+coffee Камбуз [ 1.65001, 1.63962, 3.043 ]
+entry Жилая палуба [ -0.24, 4.83162, -3.33 ]
+med Медотсек [ -0.24, 4.85188, -5.18 ]
+pad Медотсек [ -0.71, 4.8371, -6.99 ]
+shaft Лестница [ 1.65, -0.01767, -3.175 ]
+hold Грузовая зона [ 1.65, -1.56, -2.063 ]
+web Грузовая зона [ 0.48, -1.57196, 0.807 ]
+closed Грузовая зона [ 1.25, -1.54802, 1.767 ]
+open Грузовая зона [ 1.25, -1.54802, 1.767 ]
+outer Шлюз [ 1.25, -1.56076, 4.747 ]
+plant Машинная палуба [ 0.6199, -4.74962, -3.51498 ]
+Round trip 03 → 02 → 03 → 04 → airlock → 05 → 04 → 03 OK
+[.WebGL-0x318c001e6000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x318c001e6000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x318c001e6000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+Внутренняя дверь [ 1.25, -1.559999942779541, 4.670000076293945 ] EПроверить давление в шлюзе
+seal Шлюз [ 1.25, -1.56, 4.67 ]
+[.WebGL-0x318c001e6000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+opened Шлюз [ 1.25, -1.56, 4.67 ]
+Что пройдёт в лифт? [ 0.4099999964237213, -1.5679349899291992, 1.590000033378601 ] EВзять кофр М-02
+case Грузовая зона [ 0.41, -1.56793, 1.59 ]
+К лифту [ 0.4099999964237213, -1.5679349899291992, 1.590000033378601 ] E
+collected Грузовая зона [ 0.41, -1.56793, 1.59 ]
+Крепление [ -0.9800000190734863, -1.559999942779541, -1.1100000143051147 ] EЗакрепить кофр
+loose Лифт ↑ 02 [ -0.98, -1.56, -1.11 ]
+fixed Лифт ↑ 02 [ -0.98, -1.56, -1.11 ]
+Медсклад [ 0.4099999964237213, 4.840000152587891, -1.1100000143051147 ] E
+Медсклад [ -3.869983673095703, 4.828014850616455, -0.5728707909584045 ] E
+shut Медсклад [ -3.29998, 4.83568, -0.57291 ]
+tray Медсклад [ -3.29998, 4.83568, -0.57291 ]
+empty Медсклад [ -3.29832, 4.83146, -0.57287 ]
+full Медсклад [ -3.29832, 4.83146, -0.57287 ]
+М-02 доставлен [ -3.2983171939849854, 4.8314642906188965, -0.5728725790977478 ] E
+delivered Медсклад [ -3.29832, 4.83146, -0.57287 ]
+Внутренняя дверь [ 1.25, -1.559999942779541, 4.670000076293945 ] EПроверить давление в шлюзе
+Freight, replay and exit during lift OK

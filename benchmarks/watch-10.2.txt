@@ -1,0 +1,37 @@
+galley 48.1 35.8 26.4
+table 54.8 None 30.9
+bunk 51.2 None 26.8
+ladder 75.3 None 33.7
+hold 68.4 48.1 30.0
+lock 58.5 None 27.7
+ward 117.3 None 82.6
+plant 58.7 None 28.7
+Button, L, reload, seven widths and journal OK
+[.WebGL-0x2fd4001dd400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x2fd4001dd400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x2fd4001dd400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x2fd4001dd400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+galley Камбуз [ 0.87, 1.64, 4.663 ]
+table Камбуз [ -0.26599, 1.64252, 2.98299 ]
+coffee Камбуз [ 1.65001, 1.63962, 3.043 ]
+entry Жилая палуба [ -0.24, 4.83162, -3.33 ]
+med Медотсек [ -0.24, 4.85188, -5.18 ]
+pad Медотсек [ -0.71, 4.8371, -6.99 ]
+shaft Лестница [ 1.65, -0.01767, -3.175 ]
+hold Грузовая зона [ 1.65, -1.56, -2.063 ]
+web Грузовая зона [ 0.48, -1.57196, 0.807 ]
+closed Грузовая зона [ 1.25, -1.54802, 1.767 ]
+open Грузовая зона [ 1.25, -1.54802, 1.767 ]
+outer Шлюз [ 1.25, -1.56076, 4.747 ]
+plant Машинная палуба [ 0.6199, -4.74962, -3.51498 ]
+Round trip 03 → 02 → 03 → 04 → airlock → 05 → 04 → 03 OK
+2096 7868 triangles 831400 objects 12829 lights 152
+Interior triangles removed 52588 planar candidates 1964
+Walkable centres 03: 35.90 m²
+Walkable centres 04: 39.86 m²
+Walkable centres 02: 49.42 m²
+Walkable centres 05: 14.47 m²
+Vertex/index buffers 158999808 -> 57964768 bytes; 287 batches
+pass 0 done
+pass 1 done
+pass 2 done

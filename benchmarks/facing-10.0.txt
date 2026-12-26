@@ -1,0 +1,1 @@
+4375038 triangles checked; 493435 potentially visible triangles retained.

@@ -1,0 +1,52 @@
+{
+  "galley": {
+    "meanAbsolute": 0.0,
+    "maximum": 0,
+    "changed": 0
+  },
+  "berths": {
+    "meanAbsolute": 0.0,
+    "maximum": 0,
+    "changed": 0
+  },
+  "owners": {
+    "meanAbsolute": 0.0,
+    "maximum": 0,
+    "changed": 0
+  },
+  "med": {
+    "meanAbsolute": 0.0,
+    "maximum": 0,
+    "changed": 0
+  },
+  "amos": {
+    "meanAbsolute": 0.0,
+    "maximum": 0,
+    "changed": 0
+  },
+  "alex": {
+    "meanAbsolute": 0.0,
+    "maximum": 0,
+    "changed": 0
+  },
+  "reserve": {
+    "meanAbsolute": 0.0,
+    "maximum": 0,
+    "changed": 0
+  },
+  "shaft": {
+    "meanAbsolute": 0.0,
+    "maximum": 0,
+    "changed": 0
+  },
+  "hold": {
+    "meanAbsolute": 0.0,
+    "maximum": 0,
+    "changed": 0
+  },
+  "outer": {
+    "meanAbsolute": 0.0,
+    "maximum": 0,
+    "changed": 0
+  }
+}

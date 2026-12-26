@@ -1,0 +1,218 @@
+[
+ {
+  "pose": {
+   "name": "hatchMid-0.3",
+   "x": 1.65,
+   "y": -0.3,
+   "z": -3.175,
+   "yaw": 0,
+   "pitch": -1.07,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": 0,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 1,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ]
+  },
+  "count": 0,
+  "black": 0,
+  "largest": 0,
+  "tri": 53375,
+  "calls": 56
+ },
+ {
+  "pose": {
+   "name": "hatchMid0",
+   "x": 1.65,
+   "y": 0,
+   "z": -3.175,
+   "yaw": 0,
+   "pitch": -1.07,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": 0,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 1,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ]
+  },
+  "count": 30,
+  "black": 0,
+  "largest": 1,
+  "tri": 58750,
+  "calls": 66
+ },
+ {
+  "pose": {
+   "name": "hatchMid0.3",
+   "x": 1.65,
+   "y": 0.3,
+   "z": -3.175,
+   "yaw": 0,
+   "pitch": -1.07,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": 0,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 1,
+   "upperHatch": 0,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ]
+  },
+  "count": 16,
+  "black": 0,
+  "largest": 15,
+  "tri": 62717,
+  "calls": 70
+ },
+ {
+  "pose": {
+   "name": "upperHatchMid-0.3",
+   "x": 1.65,
+   "y": 2.9000000000000004,
+   "z": -3.175,
+   "yaw": 0,
+   "pitch": -1.07,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": -1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 1,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ]
+  },
+  "count": 23,
+  "black": 0,
+  "largest": 22,
+  "tri": 68932,
+  "calls": 73
+ },
+ {
+  "pose": {
+   "name": "upperHatchMid0",
+   "x": 1.65,
+   "y": 3.2,
+   "z": -3.175,
+   "yaw": 0,
+   "pitch": -1.07,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": -1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 1,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ]
+  },
+  "count": 52,
+  "black": 0,
+  "largest": 22,
+  "tri": 77335,
+  "calls": 80
+ },
+ {
+  "pose": {
+   "name": "upperHatchMid0.3",
+   "x": 1.65,
+   "y": 3.5,
+   "z": -3.175,
+   "yaw": 0,
+   "pitch": -1.07,
+   "door": 1,
+   "privacy": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "platform": -1,
+   "gates": [
+    0,
+    0,
+    0
+   ],
+   "hatch": 0,
+   "upperHatch": 1,
+   "cover": 0,
+   "drive": [
+    0,
+    0
+   ]
+  },
+  "count": 38,
+  "black": 0,
+  "largest": 20,
+  "tri": 81375,
+  "calls": 83
+ }
+]

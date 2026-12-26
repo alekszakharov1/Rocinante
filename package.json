@@ -1,0 +1,30 @@
+{
+  "name": "roci",
+  "version": "11.3.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node tools/headroom.js --check && node tools/fit.js && node tools/check-sill.js && node tools/seams.js && node tools/routes.js && node tools/upper.js && node tools/walk.js && node tools/lift.js && node tools/access.js && node tools/resize.js && node tools/hygiene.js",
+    "dev": "vite --host 0.0.0.0 --port 3000 --strictPort",
+    "build": "vite build",
+    "bake": "bash tools/bake.sh && node tools/headroom.js",
+    "release": "npm run build && python3 tools/release.py",
+    "test:stability": "node tools/facing-test.js && node tools/surface-scan.js && node tools/check-openings.js && node tools/meter-test.js && node tools/label-fit.js",
+    "prepare": "node tools/restore.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@fontsource/russo-one": "^5.3.1",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0",
+    "vite": "^7.3.8",
+    "esbuild": "^0.28.2"
+  }
+}

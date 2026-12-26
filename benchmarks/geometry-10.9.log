@@ -1,0 +1,28 @@
+8 deck samples, 5 cabinet columns and 84 pipe ends clear.
+35 numbered lines, 10 narrow collar gaps clear.
+24 clear sight lines between pipes, both hatch wiring looms separated.
+03-A and 04-A cover sweeps clear including 2 mm margin.
+Eight door leaves including grips have 1 mm clearance throughout.
+10368 conduit triangles have continuous material coordinates.
+214 markings supported. Both galley corners clear.
+Ladder fixed radial clearance 0.500 m
+Lift fixed radial clearance 0.637 m
+Upper ladder fixed radial clearance 0.500 m
+Upper lift fixed radial clearance 0.637 m
+Machinery ladder fixed radial clearance 0.299 m
+8 crates within 1.20 × 0.90 m, clear of shaft
+Crew passage, service bays, furnishings and door states OK
+Deck 02 access, bunks and both shaft landings OK
+5 sliding doors tested from both sides. Shower approach clear.
+8 faceted food labels fit their sleeves
+Airlock leaf and window clear for the full travel, including 3 mm margin.
+Both sides of the double berth and foot clearance OK.
+03 72 routes OK
+04 81 routes OK
+02 121 routes OK
+05 49 routes OK
+03 {'Камбуз': 112, 'Койки': 90, 'Каюта': 64, 'Изголовье слева': 56, 'Изголовье справа': 52, 'Гальюн': 64, 'Бельевой шкаф': 56, 'Панель 03-A': 64, 'Лифт': 112}
+04 {'Трюм': 160, 'Мастерская': 102, 'Шкафы EVA': 86, 'Шлюз': 136, 'Панель 04-A': 66, 'Панель 04-B': 160, 'Трап на 05': 94, 'Лифт': 136, 'Шлюз → лифт': 136}
+02 {'Медотсек': 68, 'Медсклад': 68, 'Смотровая': 68, 'Каюта Амоса': 68, 'Каюта Алекса': 68, 'Запасные койки': 68, 'Прачечная': 68, 'Гальюн': 68, 'Душ': 68, 'У кресла': 60, 'Лифт': 68}
+05 {'Теплообменник': 94, 'Коллекторы': 94, 'Распределительный щит': 94, 'Граница реакторного зала': 94, 'Фильтры': 94, 'Кассеты ЗИП': 94}
+24 belts; 40 accessible anchors; 360 cross sections. Interface limits in mm: 0.21596735559992197 2.721198359458832

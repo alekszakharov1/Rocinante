@@ -1,0 +1,26 @@
+import {begin} from './browser.js'
+import {strict as assert} from 'node:assert'
+const {browser,page}=await begin(640,387)
+try{
+ await page.keyboard.press('m')
+ await page.waitForSelector('#mapMenu[open]')
+ await page.setViewportSize({width:390,height:844})
+ await page.waitForFunction(()=>document.querySelector('#view').width===390)
+ await page.screenshot({path:'/tmp/map-mobile.png'})
+ await page.keyboard.press('m')
+ await page.waitForSelector('#mapMenu',{state:'hidden'})
+ await page.screenshot({path:'/tmp/v7-touch.png'})
+ await page.setViewportSize({width:844,height:390})
+ await page.waitForFunction(()=>document.querySelector('#view').width===844)
+ await page.screenshot({path:'/tmp/v7-landscape.png'})
+ await page.mouse.click(434,210)
+ await page.waitForFunction(()=>document.pointerLockElement!==null)
+ await page.keyboard.press('m')
+ await page.waitForSelector('#mapMenu[open]')
+ await page.waitForFunction(()=>document.pointerLockElement===null)
+ await page.keyboard.press('m')
+ await page.waitForFunction(()=>document.body.classList.contains('using'))
+ await page.keyboard.press('Escape')
+ assert(!await page.locator('#mapMenu').isVisible())
+ console.log('Portrait and landscape after map, mouse resume OK')
+}finally{await browser.close()}

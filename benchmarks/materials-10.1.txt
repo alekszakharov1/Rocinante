@@ -1,0 +1,38 @@
+Identical lighting, meshes, UVs and masks. Changed vertex tags: {(0, 9): 39356, (7, 8): 1184, (10, 19): 41631, (2, 8): 4524}
+galley mean absolute channel difference 1.02 black dropouts 0
+table mean absolute channel difference 2.76 black dropouts 0
+mugs mean absolute channel difference 4.01 black dropouts 0
+seat mean absolute channel difference 3.09 black dropouts 0
+pantry mean absolute channel difference 0.96 black dropouts 0
+coffee mean absolute channel difference 1.39 black dropouts 0
+counter mean absolute channel difference 1.3 black dropouts 0
+berths mean absolute channel difference 1.54 black dropouts 0
+bed mean absolute channel difference 1.47 black dropouts 0
+hold mean absolute channel difference 1.94 black dropouts 0
+lock mean absolute channel difference 0.81 black dropouts 0
+ward mean absolute channel difference 1.99 black dropouts 0
+8 deck samples, 5 cabinet columns and 84 pipe ends clear.
+170 markings supported. Both galley corners clear.
+Ladder fixed radial clearance 0.500 m
+Lift fixed radial clearance 0.637 m
+Upper ladder fixed radial clearance 0.500 m
+Upper lift fixed radial clearance 0.637 m
+Machinery ladder fixed radial clearance 0.299 m
+8 crates within 1.20 × 0.90 m, clear of shaft
+Crew passage, service bays, furnishings and door states OK
+Deck 02 access, bunks and both shaft landings OK
+5 sliding doors tested from both sides. Shower approach clear.
+8 faceted food labels fit their sleeves
+Airlock leaf and window clear for the full travel, including 3 mm margin.
+Both sides of the double berth and foot clearance OK.
+03 72 routes OK
+04 81 routes OK
+02 121 routes OK
+05 49 routes OK
+Moving car to sill, minimum horizontal gap in mm 13
+table 4 turns, fast, high, return to balanced OK
+pantry 4 turns, fast, high, return to balanced OK
+berths 4 turns, fast, high, return to balanced OK
+hold 4 turns, fast, high, return to balanced OK
+lock 4 turns, fast, high, return to balanced OK
+ward 4 turns, fast, high, return to balanced OK

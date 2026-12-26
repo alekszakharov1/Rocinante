@@ -1,0 +1,18 @@
+[.WebGL-0x26b4001f1400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x26b4001f1400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x26b4001f1400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+galley Камбуз [ 0.87, 1.64, 4.663 ]
+[.WebGL-0x26b4001f1400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+table Камбуз [ -0.26599, 1.64252, 2.98299 ]
+coffee Камбуз [ 1.65001, 1.63962, 3.043 ]
+entry Жилая палуба [ -0.24, 4.83162, -3.33 ]
+med Медотсек [ -0.24, 4.85188, -5.18 ]
+pad Медотсек [ -0.71, 4.8371, -6.99 ]
+shaft Лестница [ 1.65, -0.01767, -3.175 ]
+hold Грузовая зона [ 1.65, -1.56, -2.063 ]
+web Грузовая зона [ 0.48, -1.57196, 0.807 ]
+closed Грузовая зона [ 1.25, -1.54802, 1.767 ]
+open Грузовая зона [ 1.25, -1.54802, 1.767 ]
+outer Шлюз [ 1.25, -1.56076, 4.747 ]
+plant Машинная палуба [ 0.6199, -4.74893, -3.51498 ]
+Round trip 03 → 02 → 03 → 04 → airlock → 05 → 04 → 03 OK

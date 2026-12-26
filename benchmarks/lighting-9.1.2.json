@@ -1,0 +1,50 @@
+{
+  "galley": {
+    "meanAbsoluteDifference": 0.5942954421043396,
+    "darkPixels": 0.0
+  },
+  "table": {
+    "meanAbsoluteDifference": 1.5983078479766846,
+    "darkPixels": 0.0
+  },
+  "coffee": {
+    "meanAbsoluteDifference": 0.5146534442901611,
+    "darkPixels": 0.0
+  },
+  "entry": {
+    "meanAbsoluteDifference": 13.498886108398438,
+    "darkPixels": 0.0
+  },
+  "med": {
+    "meanAbsoluteDifference": 33.25542068481445,
+    "darkPixels": 0.0
+  },
+  "pad": {
+    "meanAbsoluteDifference": 20.670791625976562,
+    "darkPixels": 0.0
+  },
+  "shaft": {
+    "meanAbsoluteDifference": 0.4204327166080475,
+    "darkPixels": 0.0
+  },
+  "hold": {
+    "meanAbsoluteDifference": 0.3619868755340576,
+    "darkPixels": 0.0
+  },
+  "web": {
+    "meanAbsoluteDifference": 0.34929826855659485,
+    "darkPixels": 0.0
+  },
+  "closed": {
+    "meanAbsoluteDifference": 1.1908310651779175,
+    "darkPixels": 0.0
+  },
+  "open": {
+    "meanAbsoluteDifference": 1.1004773378372192,
+    "darkPixels": 0.000102010201020102
+  },
+  "outer": {
+    "meanAbsoluteDifference": 0.3519878685474396,
+    "darkPixels": 0.0023322332233223324
+  }
+}
