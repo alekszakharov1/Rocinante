@@ -8,11 +8,11 @@ void microFinish(int id,vec4 texel,float pixel,float rim,inout vec2 slope,inout 
  float resolved=1.-smoothstep(.0012,.006,pixel);
  float relief=texel.b-.5;
  if(id==5){
-  slope*=mix(vec2(.72),vec2(.64,1.22),resolved);
-  rough+=.052*(1.-resolved)-.38*relief;
+  slope*=mix(vec2(.72),vec2(.61,1.3),resolved);
+  rough+=.048*(1.-resolved)-.41*relief;
  }else if(id==2||id==8){
-  slope*=1.+.42*resolved;
-  rough=max(.72,rough-.32*relief);
+  slope*=1.+.48*resolved;
+  rough=max(.73,rough-.3*relief);
  }else if(id==9){
   slope*=1.+.48*resolved;
   rough=clamp(rough-.55*relief,.53,.9);
@@ -25,10 +25,11 @@ void microFinish(int id,vec4 texel,float pixel,float rim,inout vec2 slope,inout 
 // Rough surfaces scatter grazing reflections. Yarn also scatters incident
 // light along its raised fibres, tinted by the dye.
 vec3 finishFresnel(vec3 f0,float fifth,float rough){
- return mix(f0,max(f0,vec3(1.-.78*rough*rough)),fifth);
+ float cap=max(f0.r,f0.b)<.02?1.-.92*rough*rough:1.-.75*rough*rough;
+ return mix(f0,max(f0,vec3(cap)),fifth);
 }
 vec3 nap(vec3 dye,float height,float grazing){
- return (.062+.25*sqrt(max(dye,vec3(0.))))*grazing*grazing*clamp(1.+3.*(height-.5),.55,1.48);
+ return (.074+.29*sqrt(max(dye,vec3(0.))))*(grazing*grazing*(.65+.55*grazing))*clamp(1.+3.2*(height-.5),.52,1.54);
 }
 vec2 tapeUV(){
  vec2 uv=panel.z<panel.w?panel.xy:panel.yx;

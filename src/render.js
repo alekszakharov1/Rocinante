@@ -100,7 +100,7 @@ function hullShader(map,environment,surfaces,wear,galley=false){
    #ifdef MESS
    float level=clamp(1.34+roughness*5.35,2.18,5.);
    #else
-   float level=clamp(1.75+roughness*5.38,2.36,5.);
+   float level=clamp(1.58+roughness*5.32,2.18,5.);
    #endif
    float pad=exp2(ceil(level))*.002;
    uv.y=(probeCentre.w+clamp(uv.y,pad,1.-pad))/12.;
@@ -108,6 +108,12 @@ function hullShader(map,environment,surfaces,wear,galley=false){
    // Soften the brightest reflected emitters on brushed panels.
    vec3 reflected=hit*hit*20.8;
    return reflected/(1.+reflected*(.039+.13*roughness));
+  }
+  vec3 roomBounce(vec3 direction){
+   vec2 uv=vec2(atan(direction.z,direction.x)*.15915494+.5,asin(clamp(direction.y,-1.,1.))*.31830989+.5);
+   uv.y=(probeCentre.w+clamp(uv.y,.064,.936))/12.;
+   vec3 hit=textureLod(environment,uv,5.).rgb;
+   return min(hit*hit*3.4,vec3(.42));
   }
   ${surfaceDetail}
   #ifdef MESS
@@ -183,7 +189,8 @@ function hullShader(map,environment,surfaces,wear,galley=false){
    // unlit cavities stay dark and the watch gain still applies.
    float lux=dot(light,vec3(.2126,.7152,.0722));
    vec3 bounce=mix(vec3(.78,.93,1.),vec3(1.,.79,.57),smoothstep(.0,.16,light.r-light.b));
-   light+=bounce*(.23*lux/(1.+3.*lux))*(1.-.55*abs(n.y));
+   if(!fastMode)bounce=mix(bounce,roomBounce(n),.42);
+   light+=bounce*(.21*lux/(1.+2.8*lux))*(.66-.28*n.y);
    // Recessed strip above the service channels, including the sliding bay.
    if(pipe){
     float h=rest.y+(rest.y<0.?3.2:0.);
@@ -292,8 +299,14 @@ function hullShader(map,environment,surfaces,wear,galley=false){
     tone*=.72+.091*rub-.102*contact;
     worn*=.17;
    }else{
-    tone*=1.-.094*contact;
-    rough+=.048*contact;
+    tone*=1.-.115*contact;
+    rough+=.054*contact;
+   }
+   float deckY=pos.y+(pos.y< -3.48?6.4:pos.y<-.14?3.2:pos.y>3.03?-3.2:0.);
+   if(abs(n.y)<.38&&deckY>-.005&&deckY<.046){
+    float floorAO=1.-smoothstep(0.,.046,deckY);
+    tone*=1.-.16*floorAO;
+    rough+=.045*floorAO;
    }
    vec2 fillet=vec2(0.);
    if(rubber){
@@ -353,14 +366,15 @@ function hullShader(map,environment,surfaces,wear,galley=false){
    vec3 normal=normalize(n+perturb);
    float grazing=1.-clamp(dot(normal,eye),.01,1.);
    float g2=grazing*grazing;
-   float conductor=metal?.57:worn*.4;
+   float conductor=metal?.68:worn*.4;
    vec3 f0=mix(vec3(fabric?.012:k==3?.068:.044),base,conductor);
    vec3 fres=finishFresnel(f0,g2*g2*grazing,rough);
    // Reduce the high-frequency normal lobe for distant, matte finishes.
    vec3 glossy=normalize(n+perturb*mix(.19,.62,conductor));
    vec3 spec=reflectedRoom(pos,reflect(-eye,glossy),rough);
    float visibility=.12+.88*smoothstep(.018,.58,length(light));
-   vec3 rgb=light*base*(1.-.56*conductor)*(1.-fres);
+   vec3 rgb=light*base*(1.-.68*conductor)*(1.-fres);
+   if(k==2&&panel.z==0.)rgb*=clamp(.86+.22*normal.y+.06*abs(normal.x),.68,1.07);
 
    // Broad highlights from the recessed strips on longitudinal pipe runs.
    // Use the nearest point of the line source along Z. Avoid projecting a
@@ -385,7 +399,8 @@ function hullShader(map,environment,surfaces,wear,galley=false){
        *smoothstep(.04,.55,length(view))*smoothstep(.0,.32,n.y);
     }
    }
-   rgb+=spec*fres*((1.17-.62*rough)*visibility);
+   float specScale=(k==2||tape)?.18:(k==7?.58:1.);
+   rgb+=spec*fres*((1.17-.62*rough)*visibility*specScale);
    if((metal||k==3)&&(ward||hold||pos.y< -3.48)){
     vec3 ray=reflect(-eye,glossy);
     vec3 bar=vec3(0.);
@@ -431,8 +446,8 @@ export async function setup(canvas){
  const scene=new T.Scene()
  const layers=Array.from({length:32},()=>new T.Group())
  scene.add(...layers)
- const base=import.meta.env.BASE_URL
- const asset=p=>base==='/'?p:base+p.slice(1)
+ const base=(document.querySelector('link[rel=icon]')?.getAttribute('href')||'').replace(/mark\.svg$/,'')
+ const asset=p=>p[0]==='/'&&base&&!base.startsWith('data:')?base+p.slice(1):p
  const mark=new Image();mark.src=asset('/mark.svg')
  const [meta,raw,map,environment,packed]=await Promise.all([
   fetch(asset('/manifest.json')).then(r=>r.json()),
@@ -525,23 +540,36 @@ export async function setup(canvas){
  const depthMaterial=new T.MeshBasicMaterial({colorWrite:false,polygonOffset:true,
   polygonOffsetFactor:1,polygonOffsetUnits:3})
  function depthPanel(k){
-  const vertices=[],a=new T.Vector3(),b=new T.Vector3(),c=new T.Vector3()
+  const vertices=[],indices=[],vertMap=new Map()
+  const a=new T.Vector3(),b=new T.Vector3(),c=new T.Vector3()
   for(const mesh of layers[k].children){
    if(mesh.material!==mat&&mesh.material!==mess)continue
    const {attributes:{position:p},index}=mesh.geometry
-   const indices=index?.array
+   const src=index?.array
    for(let j=0;j<(index?.count??p.count);j+=3){
-    const u=indices?indices[j]:j,v=indices?indices[j+1]:j+1,w=indices?indices[j+2]:j+2
+    const u=src?src[j]:j,v=src?src[j+1]:j+1,w=src?src[j+2]:j+2
     a.fromBufferAttribute(p,u)
     b.fromBufferAttribute(p,v).sub(a)
     c.fromBufferAttribute(p,w).sub(a)
     if(b.cross(c).lengthSq()<(k===2?.00012:.007))continue
-    for(const i of [u,v,w])vertices.push(p.getX(i),p.getY(i),p.getZ(i))
+    for(const i of [u,v,w]){
+     const x=p.getX(i),y=p.getY(i),z=p.getZ(i)
+     const key=x+','+y+','+z
+     let idx=vertMap.get(key)
+     if(idx===undefined){
+      idx=vertices.length/3
+      vertMap.set(key,idx)
+      vertices.push(x,y,z)
+     }
+     indices.push(idx)
+    }
    }
   }
   const geo=new T.BufferGeometry()
   geo.setAttribute('position',new T.Float32BufferAttribute(vertices,3))
+  geo.setIndex(vertices.length/3>65535?new T.Uint32BufferAttribute(indices,1):new T.Uint16BufferAttribute(indices,1))
   const mesh=new T.Mesh(geo,depthMaterial)
+  indexFacing(mesh,.5)
   mesh.renderOrder=-2
   scene.add(mesh)
   return mesh
@@ -571,6 +599,14 @@ export async function setup(canvas){
    mesh.userData.bounds=mesh.geometry.boundingBox.clone().applyMatrix4(mesh.matrix)
   }
  }
+ // Local bounding boxes for auxiliary moving layers (doors, gates, panels, hatch covers).
+ const auxBounds=new Map(),tmpBox=new T.Box3()
+ for(const k of [2,3,4,5,7,8,9,10,11,12,14,15,16,17,18,19,20,21,22,23,24,26,28,30,31]){
+  const grp=layers[k]
+  grp.updateMatrixWorld(true)
+  const b=new T.Box3().setFromObject(grp,true)
+  if(!b.isEmpty())auxBounds.set(k,b)
+ }
  const support=new T.Vector3()
  function outside(plane,bounds){
   const {min,max}=bounds,n=plane.normal
@@ -584,15 +620,34 @@ export async function setup(canvas){
  const partitions=[
   [0,0,[[1.7,.92]]],[0,-5.4,[[-.48,.69]]],[1,-5.4,[[0,.81]]],
   [1,3.29,[[1.25,.87],[-1.84,.69]]],[13,1,[[0,1.08]]],
-  [13,-4.6,[[-.24,.86],[4.35,.59]]],[13,4,[[0,.69]]]
+  [13,-4.6,[[-.24,.86],[4.35,.59,0]]],[13,4,[[0,.69]]]
  ].map(([layer,z,apertures])=>{
   const y=layer===0?0:layer===1?-levelPitch:levelPitch
-  const windows=apertures.map(([x,w])=>{
+  const windows=apertures.map(([x,w,door])=>{
    const centre=new T.Vector3(x,y+1.15,z)
    const corners=rim.map(([u,v])=>new T.Vector3(x+u*w,y+1.15+v*1.25,z))
-   return {centre,corners,box:new T.Box3().setFromPoints(corners),planes:rim.map(()=>new T.Plane())}
+   return {centre,corners,box:new T.Box3().setFromPoints(corners),planes:rim.map(()=>new T.Plane()),door}
   })
-  return {layer,z,y,windows}
+  return {layer,z,y,windows,active:false,dist:0}
+ })
+ // Single-door side and end rooms whose interiors are invisible from outside
+ // unless the eye stands before the open doorway (and vice versa).
+ const enclosures=[
+  [13,-5.1,-1.82,-2.14,1.0,'z',-2.14,-1,-2.615,.64,-1],
+  [13,-5.1,-1.0,1.0,4.0,'x',-1.0,1,2.5,.66,1],
+  [13,1.0,5.1,1.0,4.0,'x',1.0,-1,2.5,.66,2],
+  [13,1.0,5.1,-1.62,1.0,'x',1.0,-1,-.31,.66,-1],
+  [13,3.45,5.3,-9.3,-2.14,'x',3.45,-1,-3.37,1.28,-1],
+  [0,-3.5,1.25,-9.3,-6.4,'z',-6.4,1,.59,.58,3],
+  [0,1.25,3.5,-9.3,-5.4,'x',1.25,-1,-5.91,.55,4]
+ ].map(([layer,xMin,xMax,zMin,zMax,axis,face,outSign,u,w,door])=>{
+  const y=layer===0?0:layer===1?-levelPitch:levelPitch
+  const other=axis==='x'?'z':'x'
+  const pt=(a,b,yy)=>axis==='x'?new T.Vector3(a,yy,b):new T.Vector3(b,yy,a)
+  const centre=pt(face,u,y+1.15)
+  const corners=rim.map(([su,sv])=>pt(face,u+su*w,y+1.15+sv*1.25))
+  const aperture={centre,corners,box:new T.Box3().setFromPoints(corners),planes:rim.map(()=>new T.Plane()),inView:false}
+  return {layer,y,xMin,xMax,zMin,zMax,axis,other,face,outSign,u,w,door,aperture,mode:0}
  })
  function throughPartition(partition,bounds){
   openings:for(const aperture of partition.windows){
@@ -608,15 +663,84 @@ export async function setup(canvas){
    if(plane.distanceToPoint(centre)<0)plane.negate()
   })
  }
- let plantOpen=false
+ const activePartitions={0:[],1:[],13:[]}
+ function boxVisibleByPortals(layer,bounds){
+  for(const p of (activePartitions[layer]||[])){
+   const behind=lastEye.z>p.z?bounds.max.z<p.z-.03:bounds.min.z>p.z+.03
+   if(behind&&!throughPartition(p,bounds))return false
+  }
+  for(const e of enclosures){
+   if(e.layer!==layer||!e.mode)continue
+   if(e.mode===1){
+    const out=bounds.max.x<e.xMin-.03||bounds.min.x>e.xMax+.03||bounds.max.z<e.zMin-.03||bounds.min.z>e.zMax+.03
+    if(!out)continue
+    if((e.door>=0&&currentPrivacy[e.door]===0)||!e.aperture.inView)return false
+    for(const plane of e.aperture.planes)if(outside(plane,bounds))return false
+   }else{
+    const inside=bounds.min.x>e.xMin+.03&&bounds.max.x<e.xMax-.03&&bounds.min.z>e.zMin+.03&&bounds.max.z<e.zMax-.03
+    if(!inside)continue
+    if(e.mode===-2||!e.aperture.inView)return false
+    for(const plane of e.aperture.planes)if(outside(plane,bounds))return false
+   }
+  }
+  return true
+ }
+ function boxVisible(layer,bounds){
+  return frustum.intersectsBox(bounds)&&boxVisibleByPortals(layer,bounds)
+ }
+ let plantOpen=false,currentPrivacy=doors.map(d=>d.initial),currentSlot=-1,currentExt=0,currentRiding=false
+ const lastEye=new T.Vector3()
  function updateDecks(hatch,upperHatch,riding){
   const eye=camera.position
+  lastEye.copy(eye)
+  activePartitions[0].length=activePartitions[1].length=activePartitions[13].length=0
   for(const p of partitions){
    p.active=eye.y>p.y+.01&&eye.y<p.y+2.82&&Math.abs(eye.z-p.z)>.22
    if(!p.active)continue
-   for(const aperture of p.windows){
-    aperture.inView=frustum.intersectsBox(aperture.box)
-    if(aperture.inView)clipPlanes(eye,aperture.centre,aperture.corners,aperture.planes)
+   p.dist=Math.abs(eye.z-p.z)
+   activePartitions[p.layer].push(p)
+  }
+  for(const k of [0,1,13]){
+   const list=activePartitions[k]
+   list.sort((a,b)=>a.dist-b.dist)
+   for(let i=0;i<list.length;i++){
+    const p=list[i]
+    for(const aperture of p.windows){
+     if(aperture.door!==undefined&&currentPrivacy[aperture.door]===0){aperture.inView=false;continue}
+     let ok=frustum.intersectsBox(aperture.box)
+     if(ok)for(let j=0;j<i;j++){
+      const near=list[j]
+      const behind=eye.z>near.z?aperture.box.max.z<near.z-.03:aperture.box.min.z>near.z+.03
+      if(behind&&!throughPartition(near,aperture.box)){ok=false;break}
+     }
+     aperture.inView=ok
+     if(ok)clipPlanes(eye,aperture.centre,aperture.corners,aperture.planes)
+    }
+   }
+  }
+  for(const e of enclosures){
+   e.mode=0
+   if(eye.y<=e.y+.01||eye.y>=e.y+2.82)continue
+   const inThreshold=Math.abs(eye[e.axis]-e.face)<=.24&&Math.abs(eye[e.other]-e.u)<=e.w+.24
+   if(inThreshold)continue
+   const inRoom=eye.x>e.xMin&&eye.x<e.xMax&&eye.z>e.zMin&&eye.z<e.zMax
+   if(inRoom){
+    e.mode=1
+    if(e.door>=0&&currentPrivacy[e.door]===0){e.aperture.inView=false;continue}
+    const ok=frustum.intersectsBox(e.aperture.box)
+    e.aperture.inView=ok
+    if(ok)clipPlanes(eye,e.aperture.centre,e.aperture.corners,e.aperture.planes)
+   }else{
+    if(e.door>=0&&currentPrivacy[e.door]===0){e.mode=-2;continue}
+    if((eye[e.axis]-e.face)*e.outSign<=.22){e.mode=-2;continue}
+    let ok=frustum.intersectsBox(e.aperture.box)
+    if(ok)for(const p of (activePartitions[e.layer]||[])){
+     const behind=eye.z>p.z?e.aperture.box.max.z<p.z-.03:e.aperture.box.min.z>p.z+.03
+     if(behind&&!throughPartition(p,e.aperture.box)){ok=false;break}
+    }
+    e.mode=-1
+    e.aperture.inView=ok
+    if(ok)clipPlanes(eye,e.aperture.centre,e.aperture.corners,e.aperture.planes)
    }
   }
   for(const k of hullLayers){
@@ -643,17 +767,41 @@ export async function setup(canvas){
     const bounds=mesh.userData.bounds
     mesh.visible=frustum.intersectsBox(bounds)&&(!opposite||!planes.some(p=>outside(p,bounds)))
     if(!mesh.visible)continue
-    for(const p of partitions){
-     if(!p.active||p.layer!==k)continue
-     const behind=eye.z>p.z?bounds.max.z<p.z-.03:bounds.min.z>p.z+.03
-     if(behind&&!throughPartition(p,bounds)){
-      mesh.visible=false
-      break
-     }
+    if(!boxVisibleByPortals(k,bounds)){
+     mesh.visible=false
+     continue
     }
-    if(mesh.visible)mesh.userData.faceEye?.(eye,frustum,camera)
+    mesh.userData.faceEye?.(eye,frustum,camera)
    }
   }
+  // Prune dependent moving layers and lockers using the same portal cones.
+  const currentDeck=eye.y< -3.35?3:eye.y<-.12?1:eye.y>3.08?2:0
+  const pruneAux=(k,hostLayer)=>{
+   if(!layers[k].visible||plantOpen)return
+   if(hostLayer>=0&&!layers[hostLayer].visible){layers[k].visible=false;return}
+   const local=auxBounds.get(k)
+   if(!local)return
+   tmpBox.copy(local).translate(layers[k].position)
+   if(!frustum.intersectsBox(tmpBox)){layers[k].visible=false;return}
+   if(hostLayer>=0&&!boxVisibleByPortals(hostLayer,tmpBox))layers[k].visible=false
+  }
+  pruneAux(2,1)
+  airlockDepth.visible=layers[2].visible
+  pruneAux(5,1)
+  pruneAux(11,0);pruneAux(12,1)
+  for(const [d,host] of hullLayers.slice(0,3).entries()){
+   pruneAux(gateLayers[d],host);pruneAux(gateLayers[d]+1,host)
+  }
+  doors.forEach(({layer,side,deck})=>{
+   for(const sign of side?[side]:[-1,1])pruneAux(layer+Number(sign>0),hullLayers[deck])
+  })
+  pruneAux(28,13)
+  if(currentDeck===2&&!layers[0].visible&&!riding)layers[3].visible=layers[4].visible=false
+  else{pruneAux(3,-1);pruneAux(4,-1)}
+  if(currentDeck===1&&!layers[0].visible&&!riding)layers[14].visible=layers[17].visible=false
+  else{pruneAux(14,-1);pruneAux(17,-1)}
+  pruneAux(30,-1);pruneAux(31,-1)
+  lockers.update(layers,currentSlot,currentExt,boxVisible)
  }
  const profiles={
   fast:{ratio:1,pixels:800000},
@@ -699,10 +847,46 @@ export async function setup(canvas){
   camera.position.set(x,y,z);camera.rotation.set(pitch,yaw,0,'YXZ')
   camera.updateMatrixWorld()
   frustum.setFromProjectionMatrix(vp.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse))
-  plantOpen=plant>0
-  updateDecks(hatch,upperHatch,riding)
+  plantOpen=plant>0;currentPrivacy=privacy;currentSlot=slot;currentExt=extension;currentRiding=riding
+  for(const k of hullLayers)layers[k].visible=true
+  const current=y< -3.35?3:y<-.12?1:y>3.08?2:0
   layers[30].position.z=-1.047*plant
-  layers[31].visible=layers[30].visible=layers[1].visible||layers[29].visible
+  layers[31].visible=layers[30].visible=true
+  doors.forEach(({layer,dx,dz,side,travel,deck},i)=>{
+   const p=privacy[i],shift=p*p*(3-2*p)*travel
+   for(const sign of side?[side]:[-1,1]){
+    const leaf=layers[layer+Number(sign>0)]
+    leaf.position.set(dx*sign*shift,0,dz*sign*shift)
+    leaf.visible=true
+   }
+  })
+  layers[28].visible=true
+  layers[28].position.x=travel*(job?.drawer||0)
+  layers[6].visible=layers[4].visible=layers[14].visible=layers[3].visible=layers[17].visible=current!==3||plantOpen
+  layers[6].position.y=-levelPitch*platform
+  for(let deck=0;deck<2;deck++){
+   layers[11+deck].visible=true
+   const a=drive[deck]
+   layers[11+deck].position.y=-.945*a*a*(3-2*a)
+  }
+  for(let deck=0;deck<3;deck++){
+   for(let leaf=0;leaf<2;leaf++){
+    const gate=layers[gateLayers[deck]+leaf]
+    gate.visible=true
+    gate.position.z=(leaf?-1:1)*.471*gates[deck]
+   }
+  }
+  layers[5].visible=true
+  layers[5].position.z=-cover*.678
+  layers[2].visible=true
+  airlockDepth.visible=true
+  airlockDepth.position.x=layers[2].position.x=-door*airlockTravel
+  mat.uniforms.leafX.value=1.25+layers[2].position.x
+  layers[4].position.x=-hatch*1.62
+  layers[14].position.x=-upperHatch*1.62
+  lockers.update(layers,slot,extension)
+  updateDecks(hatch,upperHatch,riding)
+  layers[31].visible=layers[30].visible=(layers[1].visible||layers[29].visible)&&layers[30].visible
   // Interpolate exposure along the route, independently of frame rate. A
   // stationary camera never pumps and doesn't need a second rendering pass.
   const blend=T.MathUtils.smoothstep
@@ -710,42 +894,12 @@ export async function setup(canvas){
   const intoHold=1-blend(y,-1.54,1.45)
   mat.uniforms.adaptation.value=mess.uniforms.adaptation.value=
     1+.067*intoPassage*(1-intoHold)+.113*intoHold
-  const current=y< -3.35?3:y<-.12?1:y>3.08?2:0
-  depthPanels.forEach((mesh,i)=>{mesh.visible=i===current})
-  doors.forEach(({layer,dx,dz,side,travel,deck},i)=>{
-   const p=privacy[i],shift=p*p*(3-2*p)*travel
-   for(const sign of side?[side]:[-1,1]){
-    const leaf=layers[layer+Number(sign>0)]
-    leaf.position.set(dx*sign*shift,0,dz*sign*shift)
-    leaf.visible=layers[hullLayers[deck]].visible
-   }
+  depthPanels.forEach((mesh,i)=>{
+   mesh.visible=i===current
+   if(mesh.visible)mesh.userData.faceEye?.(camera.position,frustum,camera)
   })
-  layers[28].visible=layers[13].visible
-  layers[28].position.x=travel*(job?.drawer||0)
   if(job)freight??=makeFreight(scene)
   freight?.(job,x,y,z,yaw,platform)
-  layers[6].visible=layers[4].visible=layers[14].visible=layers[3].visible=layers[17].visible=current!==3||plantOpen
-  layers[6].position.y=-levelPitch*platform
-  for(let deck=0;deck<2;deck++){
-   layers[11+deck].visible=layers[deck].visible
-   const a=drive[deck]
-   layers[11+deck].position.y=-.945*a*a*(3-2*a)
-  }
-  for(let deck=0;deck<3;deck++){
-   for(let leaf=0;leaf<2;leaf++){
-    const gate=layers[gateLayers[deck]+leaf]
-    gate.visible=layers[hullLayers[deck]].visible
-    gate.position.z=(leaf?-1:1)*.471*gates[deck]
-   }
-  }
-  layers[5].visible=layers[1].visible
-  layers[5].position.z=-cover*.678
-  layers[2].visible=layers[1].visible
-  airlockDepth.visible=layers[2].visible
-  airlockDepth.position.x=layers[2].position.x=-door*airlockTravel
-  mat.uniforms.leafX.value=1.25+layers[2].position.x
-  layers[4].position.x=-hatch*1.62
-  layers[14].position.x=-upperHatch*1.62
   for(const id of ['interdeck','upperPanel','airlock']){
    const panel=labels.get(id)
    const travel=id==='interdeck'?hatch:id==='upperPanel'?upperHatch:door
@@ -757,7 +911,6 @@ export async function setup(canvas){
    }
   }
   mat.uniforms.bayLight.value=slot===10?extension:slot===11?-extension:0
-  lockers.update(layers,slot,extension)
   renderer.render(scene,camera)
  }
  return {render,setQuality,passages:meta.passages}

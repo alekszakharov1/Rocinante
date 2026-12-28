@@ -5,7 +5,7 @@ import {Box3,Vector3,StreamDrawUsage} from 'three'
 // interval. The sphere expands by the maximum translation and the angular
 // displacement of its centre. No distance or screen-size simplification.
 const stride=48,travel=.12,angle=.075
-export function indexFacing(mesh){
+export function indexFacing(mesh,phase=0){
  const g=mesh.geometry,idx=g.index
  if(!idx||idx.count<1200)return
  const p=g.attributes.position
@@ -30,9 +30,11 @@ export function indexFacing(mesh){
  const last=new Vector3(Infinity,0,0)
  let prevYaw,prevPitch,aspect,zoom
  mesh.userData.faceEye=(eye,frustum,camera)=>{
+  const f=mesh.userData.facingPhase??phase
+  const moveLimit=travel*(1-.2*f),turnLimit=angle*(1-.28*f)
   const {rotation:{x:pitch,y:yaw}}=camera
-  if(last.distanceToSquared(eye)<travel*travel&&aspect===camera.aspect&&zoom===camera.zoom&&
-     Math.abs(prevYaw-yaw)+Math.abs(prevPitch-pitch)<angle)return
+  if(last.distanceToSquared(eye)<moveLimit*moveLimit&&aspect===camera.aspect&&zoom===camera.zoom&&
+     Math.abs(prevYaw-yaw)+Math.abs(prevPitch-pitch)<turnLimit)return
   last.copy(eye)
   prevYaw=yaw;prevPitch=pitch;aspect=camera.aspect;zoom=camera.zoom
   const {x,y,z}=eye

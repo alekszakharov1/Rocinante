@@ -9,6 +9,7 @@ export function storage(scene,labels){
  const fronts=units.map(()=>[])
  const moving=units.map(()=>new T.Group()),inside=[]
  const fixed=units.slice(0,5).map(()=>new T.Group())
+ const trays=Array(5),baseBounds=units.map(()=>new T.Box3()),workBox=new T.Box3()
  const surfaces=new T.MeshBasicMaterial({vertexColors:true})
  labels.set('lockerInterior',surfaces)
  function split(k,g){
@@ -100,7 +101,8 @@ export function storage(scene,labels){
    box(.156*k,.284,5.161,.03,.012,.22,band)
    box(.156*k,.294,5.166,.05,.01,.036,steel)
   }
-  moving[i+5].add(new T.Mesh(mergeGeometries(parts),surfaces))
+  trays[i]=new T.Mesh(mergeGeometries(parts),surfaces)
+  moving[i+5].add(trays[i])
  }
  function finish(mat,mess){
   for(const [i,values] of fronts.entries()){
@@ -112,16 +114,26 @@ export function storage(scene,labels){
   }
   fronts.length=0
   for(let i=0;i<5;i++)populate(i)
+  for(const [i,group] of moving.entries()){
+   group.updateMatrixWorld(true)
+   baseBounds[i].setFromObject(group,true)
+  }
   for(const group of [...moving,...fixed])scene.add(group)
  }
- function update(layers,slot=-1,fraction=0){
+ function update(layers,slot=-1,fraction=0,visibleBox=null){
   const t=fraction*fraction*(3-2*fraction)
   for(const [i,g] of moving.entries()){
    const u=units[i],a=slot===i?t:0
-   g.visible=layers[u.deck||0].visible
-   if(i<5)fixed[i].visible=g.visible
    if(i>=10)g.position.set((i===10?-1:1)*.044*Math.min(1,a*5),0,u.slide*Math.max(0,(a-.2)/.8))
    else g.position.set(u.drawer?0:u.slide*Math.max(0,(a-.2)/.8),0,u.drawer?-.244*a:-.093*Math.min(1,a*5))
+   let vis=layers[u.deck||0].visible
+   if(vis&&visibleBox){
+    workBox.copy(baseBounds[i]).translate(g.position)
+    vis=visibleBox(u.deck?1:0,workBox)
+   }
+   g.visible=vis
+   if(i<5)fixed[i].visible=vis&&a>0
+   else if(i<10)trays[i-5].visible=a>0
   }
  }
  return {split,decal,finish,update}

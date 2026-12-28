@@ -149,12 +149,29 @@ vec3 mess(vec3 n,vec3 eye,vec2 q,vec3 light,float material){
  }else{
   if(metal){
    satin(surf,soil,rim,base,tone,rough);
-   if(pos.y>.944&&pos.y<.95&&abs(pos.x)>2.49&&n.y>.95){
+   if(pos.y>.944&&pos.y<.951&&abs(pos.x)>2.49&&n.y>.95){
     // Satin counters are wiped along their length. The exposed lip is brighter.
     float border=abs(pos.x)-2.525;
     float lip=1.-smoothstep(.002,.047,border);
     tone*=.91+.28*lip;
     rough+=.059-.123*lip;
+    // Short contact occlusion under fixed galley hardware, tins and planters.
+    float backGap=3.152-abs(pos.x);
+    float dBack=max(0.,backGap);
+    vec2 ap=abs(pos.xz-vec2(pos.x>0.?2.815:-2.815,pos.x>0.?3.102:4.1835))-vec2(.217,.355);
+    float dAp=length(max(ap,0.));
+    vec2 sk=abs(pos.xz-vec2(2.881,1.992))-vec2(.237,.387);
+    float dSk=pos.x>0.?length(max(sk,0.)):1.;
+    vec2 tn=pos.xz-vec2(pos.x>0.?2.908:-2.908,pos.x>0.?4.270:3.077);
+    float zi=clamp(floor((pos.x>0.?-tn.y:tn.y)/.118+.5),0.,3.);
+    float dTin=length(vec2(tn.x,tn.y+(pos.x>0.?zi:-zi)*.118))-.061;
+    float dPl1=length(pos.xz-vec2(pos.x>0.?2.844:-2.844,pos.x>0.?4.562:2.785))-.123;
+    float dPl2=pos.x>0.?length(pos.xz-vec2(2.933,1.092))-.155:1.;
+    float dPl3=pos.x>0.?length(pos.xz-vec2(2.770,.722))-.079:1.;
+    float dMin=min(min(min(dBack,dAp),min(dSk,dTin)),min(dPl1,min(dPl2,dPl3)));
+    float occ=1.-smoothstep(.0,.068,max(0.,dMin));
+    tone*=1.-.34*occ;
+    rough+=.075*occ;
    }
    float oxide=1.-smoothstep(.001,.036,rim);
    rough+=.088*oxide;
@@ -202,6 +219,16 @@ vec3 mess(vec3 n,vec3 eye,vec2 q,vec3 light,float material){
    worn=0.;
   }
  }
+ if(!tape&&!leather&&!cloth&&k==0){
+  float panelContact=1.-smoothstep(.0,.038,rim);
+  tone*=1.-.08*panelContact;
+  rough+=.04*panelContact;
+ }
+ if(abs(n.y)<.38&&pos.y>-.005&&pos.y<.046){
+  float floorAO=1.-smoothstep(0.,.046,pos.y);
+  tone*=1.-.16*floorAO;
+  rough+=.045*floorAO;
+ }
  base=mix(base*max(.31,tone),vec3(.32,.33,.32),worn*.46);
  if((k==0&&!rubber)||k==5)liner(n,pixel,base,tone,rough);
  rough=clamp(rough-worn*.16,.225,.92);
@@ -219,8 +246,8 @@ vec3 mess(vec3 n,vec3 eye,vec2 q,vec3 light,float material){
  vec3 fres=finishFresnel(f0,f5,rough);
  vec3 radiance=reflectedRoom(pos,r,rough);
  float visibility=smoothstep(.016,.54,length(light));
- vec3 spec=radiance*fres*(1.15-.61*rough);
- spec+=strip(normal,eye,r,fres,rough,nv,metal);
+ vec3 spec=radiance*fres*(1.15-.61*rough)*((cloth||tape)?.20:(leather?.68:1.));
+ spec+=strip(normal,eye,r,fres,rough,nv,metal)*((cloth||tape)?.25:1.);
  if(k==4&&normal.y>.8){
   // Wide reflection of the warm pendant along the polished grain.
   vec2 miss=max(abs(pos.xz+r.xz*(2.173-pos.y)/max(.1,r.y)-vec2(-1.19,1.51))-vec2(.63,.09),0.);
