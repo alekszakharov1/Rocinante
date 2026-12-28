@@ -124,7 +124,7 @@ body.using :is(#story,#freight),body.using :is(#story,#freight) button{pointer-e
 #legend button{justify-content:flex-start;width:100%;height:34px;gap:9px;border:none;box-shadow:none;background:none;backdrop-filter:none;text-align:left}
 #legend button:hover{background:#ffffff0b}
 #legend b{background:#e5edf1;color:#10202b;border-radius:50%;width:21px;line-height:21px;text-align:center;font-family:var(--mono)}
-#legend button:nth-last-child(-n+2) b{background:#92dfd4}
+#legend .way b{background:#92dfd4}
 #legend button[aria-pressed=true] b{background:#ff9862}
 #action span{padding:5px}
 #action span:hover{color:#ffa375}

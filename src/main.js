@@ -81,7 +81,7 @@ $('#sound').onclick=()=>{
   if(audio)buttonState($('#sound'),on,on?'audio':'muted',on?'Выключить звук':'Включить звук')
  }catch(error){soundFailed(error)}
 }
-$('#journal').onclick=()=>{start.disabled=!!(climb||ride)&&!player.job;stopLook();guide.silence();dialog.showModal()}
+$('#journal').onclick=()=>{start.disabled=!!(climb||ride)&&!player.job;openMenu(dialog)}
 $('#close').onclick=()=>dialog.close()
 dialog.onclick=e=>{if(e.target!==dialog)return;const b=dialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close()}
 $('#full').onclick=async()=>{
@@ -255,14 +255,24 @@ function action(){
 const liftDialog=$('#liftMenu'),mapDialog=$('#mapMenu')
 const modal=()=>dialog.open||liftDialog.open||mapDialog.open
 let grid,resumeLook=false
+function restoreFocus(){
+ const resume=resumeLook
+ resumeLook=false
+ if(resume)startLook()
+ else canvas.focus({preventScroll:true})
+}
 function openMenu(menu){
  resumeLook=looking
  stopLook();guide.silence();menu.showModal()
 }
+for(const menu of [dialog,liftDialog,mapDialog])menu.addEventListener('close',restoreFocus)
 for(const menu of [liftDialog,mapDialog]){
  menu.querySelector('.dismiss').onclick=()=>menu.close()
  menu.onclick=e=>{if(e.target===menu)menu.close()}
 }
+for(const id of ['#sound','#tour','#lamp','#optic','#full'])$(id).addEventListener('click',e=>{
+ if(e.detail&&!modal())canvas.focus({preventScroll:true})
+})
 function chooseLift(){
  const panel=$('#floors')
  panel.replaceChildren()
@@ -278,7 +288,7 @@ function chooseLift(){
 function depart(dest){
  if(deck===dest||!liftDialog.open||player.job?.stage===6&&dest!==2)return
  liftDialog.close()
- if(resumeLook)startLook()
+ restoreFocus()
  if(player.job?.stage===6){player.job.stage=7;dirty=true;return}
  ride={...player,time:0,dest,call:Math.abs(player.platform-stops[deck])*2.1}
  player.riding=true
@@ -286,7 +296,7 @@ function depart(dest){
  sound(440,.23)
 }
 function toggleMap(){
- if(mapDialog.open){mapDialog.close();if(resumeLook)startLook();return}
+ if(mapDialog.open){mapDialog.close();restoreFocus();return}
  if(!grid||modal())return
  const current=(ride||climb)?order.reduce((a,b)=>Math.abs(player.y-eye-heights[a])<Math.abs(player.y-eye-heights[b])?a:b):deck
  const trip=ride||climb

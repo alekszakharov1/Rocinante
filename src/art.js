@@ -593,6 +593,11 @@ export function art(id,w,h,mark,salt=0){
   rect(.702,.386,.017,.38,'#d88751')
   text('0'+id.slice(-1),.85,.58,.395,'#d3d5ca','center','IBM Plex Mono',.182)
   scrape(.04,.16,.91,.64,111)
+ }else if(id.startsWith('valve')){
+  const i=+id.at(-1)
+  rect(.028,.12,.042,.76,i<2?'#2a676a':'#9b4424')
+  text(['L–02  /  A','L–02  /  B','L–01  /  A','L–01  /  B'][i],.535,.51,.52,'#222d34','center','Russo One',.86)
+  rect(.11,.83,.84,.028,'#222d34')
  }else{
   const title=id.startsWith('bunk')?'BERTH  /  0'+id.slice(-1):id.startsWith('locker')?'L  /  0'+(2+Number(id.slice(6))):({service:'CAUTION',food:'RATIONS',stores:'SUPPLY'})[id]
   text(title,.5,.533,.532,'#28323a')

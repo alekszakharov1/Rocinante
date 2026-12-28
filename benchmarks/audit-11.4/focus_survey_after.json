@@ -1,0 +1,9 @@
+{
+  "survey05": {
+    "typical": "2,80 м",
+    "buildUp": "До пола 04 ≈ 0,40 м",
+    "walkArea": "14,5 м²"
+  },
+  "focusAfterKeyM": "view",
+  "focusAfterDismiss": "view"
+}

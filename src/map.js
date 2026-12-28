@@ -117,6 +117,7 @@ export function drawPlan(grid,player,current,status,waypoint){
   list.replaceChildren()
   entries.forEach(([label,,,letter],i)=>{
    const b=document.createElement('button')
+   if(letter)b.className='way'
    b.innerHTML='<b>'+(letter||i+1)+'</b>'+label
    b.onclick=()=>paint(i)
    list.append(b)

@@ -14,7 +14,7 @@ const meshes=readGeometry(meta,raw.buffer.slice(raw.byteOffset,raw.byteOffset+ra
 // Printed markings must have a backing surface across the patch, including its edges.
 let checked=0
 for(const [k,id,w,h,m] of meta.decals){
- if(!/^(voltsDial|ampsDial|line[0-6]|montana|belt|sealLog|marsMap|seal[012]|pilotCard|shiftCard|brew|galSector|pantry[0-3]|hygiene|wash|washer|used|vac|enamel|ladder|to03|trace|scan|pump|parts|orbit|amos|alex|pharmacy|triage|bedA|bedB|reserve|medbay|lift02|landing2|linen|linenA|linenB|drive03|drive04|driveLabel|lift03|lift04|landing3|landing4|head|owners|cabin|suits|plant|loops|up04|flowA|flowB|buses|plantView|filter|spares05|isolate|workshop|return|loop|scope|panel|service|cargo|lock|airlock|equalize|pressure|outer|stripe|stores|photo|note|wear|freight|lockSerial|lid[123]|case[123])$/.test(id))continue
+ if(!/^(voltsDial|ampsDial|line[0-6]|valve[0-3]|montana|belt|sealLog|marsMap|seal[012]|pilotCard|shiftCard|brew|galSector|pantry[0-3]|hygiene|wash|washer|used|vac|enamel|ladder|to03|trace|scan|pump|parts|orbit|amos|alex|pharmacy|triage|bedA|bedB|reserve|medbay|lift02|landing2|linen|linenA|linenB|drive03|drive04|driveLabel|lift03|lift04|landing3|landing4|head|owners|cabin|suits|plant|loops|up04|flowA|flowB|buses|plantView|filter|spares05|isolate|workshop|return|loop|scope|panel|service|cargo|lock|airlock|equalize|pressure|outer|stripe|stores|photo|note|wear|freight|lockSerial|lid[123]|case[123])$/.test(id))continue
  const matrix=new T.Matrix4().fromArray(m),n=new T.Vector3(0,0,-1).transformDirection(matrix)
  const observations=[]
  for(const x of [-.47,0,.47])for(const y of [-.46,0,.46]){

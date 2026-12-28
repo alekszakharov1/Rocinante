@@ -170,6 +170,13 @@ function deck(lower){
    // Preserve the full opaque wall behind the removable duct liner.
    const bay=lower?(s<0?Math.abs(z+.427)<2.845:Math.abs(z-1.738)<1.152):
       s>0&&Math.abs(z+2.852)<2.14
+   if(!lower&&z===2.7){
+    b(x,2.535,z,.23,.148,.22,base,.014)
+    b(x-s*.1,2.535,z,.08,.148,.146,steel,.011)
+    b(s*3.08,2.473,z,.52,.024,.25,steel,.005)
+    b(s*2.96,2.59,z,.18,.36,.22,steel,.024,0,0,s*.8)
+    continue
+   }
    if(bay){
     for(const [a,d] of [[0,.5],[2.233,2.58]]){
      b(x,(a+d)/2,z,.23,d-a,.22,base,.019)
@@ -562,7 +569,7 @@ function kitchen(w,main){
  for(let i=0;i<n;i++){
   let x=(i+.5)*span-w/2
   for(let j=0;j<3;j++)cabinet(x,.244+j*.253,.77,span,.253,j===2?steel:(i%3===0?'949d9c/5':alloy))
-  cabinet(x,2.108,.63,span,.647,i===n-1?'7e3c2b/6':['abb2af/6','d3cab8/6','bcbeb4/6'][i%3],i%3===0?'food':'')
+  cabinet(x,2.108,.63,span,.647,i===n-1?'7e3c2b/6':['abb2af/6','d3cab8/6','bcbeb4/6'][i%3],i===0?'food':'')
   if(main&&i===1){
    L('note',x-.135,2.079,.6343,.197,.256,0,0,.087)
    L('photo',x+.135,2.084,.6343,.218,.221,0,0,-.091)
@@ -582,7 +589,7 @@ function kitchen(w,main){
    for(const a of sides)b(x+a*.311,1.324,.351,.033,.056,.148,steel)
   }
   for(const a of sides)b(x+a*(span*.5-.079),1.807,.64,.078,.022,.018,base)
-  if(i%3!==0&&!(main&&i===1))L('pantry'+(i%4),x,2.188,.6344,span*.691,.182)
+  if(i>0&&!(main&&i===1))L('pantry'+(i%4),x,2.188,.6344,span*.691,.182)
  }
  // Cool work lighting above food prep, with a baffle at eye level.
  b(0,1.724,.53,w-.038,.044,.136,steel,.008)
@@ -1113,7 +1120,7 @@ function serviceBay(){
  light(0,1.98,.464,.16,.28,.36,.484,.024,.04)
  S(0,.542,2.08,.182)
  section(5)
- b(0,1.36,.497,.636,1.448,.064,base,.023)
+ b(0,1.36,.497,.636,1.426,.064,base,.023)
  b(0,1.36,.535,.593,1.394,.027,'647980/5',.012)
  b(0,1.892,.552,.593,.122,.009,rust)
  L('panel',0,1.892,.5568,.534,.097)
@@ -1180,8 +1187,15 @@ function workshop(){
    section(1)
    b(1.035+s*.519,.023,2.49,.033,.014,1.045,gold)
    // Guard handles flank the approach, outside the sliding cover.
-   T([[1.13,.02,2.495+s*.578],[1.13,.923,2.495+s*.578],[1.52,.923,2.495+s*.578],[1.52,.02,2.495+s*.578]],.024,gold,.104)
-   for(const x of [1.13,1.52])b(x,.043,2.495+s*.578,.107,.079,.081,base,.01)
+   const z0=2.495+s*.578
+   if(s<0){
+    T([[1.598,.02,z0],[1.598,.923,z0],[1.13,.923,z0],[1.13,.118,z0],[1.598,.118,z0]],.024,gold,.095)
+    b(1.598,.056,z0,.104,.106,.086,base,.01)
+    b(1.598,.118,z0,.078,.064,.074,steel,.009)
+   }else{
+    T([[1.13,.02,z0],[1.13,.923,z0],[1.598,.923,z0],[1.598,.02,z0]],.024,gold,.104)
+    for(const x of [1.13,1.598])b(x,.043,z0,.104,.079,.081,base,.01)
+   }
   }
   section(30)
   b(1.035,.035,2.495,.994,.027,.994,base,.009)
@@ -1542,7 +1556,14 @@ function driveService(deck){
     c(x,1.437,.072,.019,2.862,[black,deck?gold:'598896',alloy][j])
     for(const y of [.257,.77,1.964,2.497])c(x,y,.072,.026,.067,steel,0,0,10)
    }
-   for(const y of [.324,1.76,2.402])b(s*.531,y,.092,.183,.043,.037,alloy,.005)
+   for(const y of [.257,.77,1.964,2.497]){
+    b(s*.53,y,.056,.198,.044,.034,base,.005)
+    b(s*.53,y,.104,.198,.036,.012,alloy,.004)
+    for(const u of [.441,.619]){
+     b(s*u,y,.085,.018,.036,.032,base)
+     c(s*u,y,.112,.008,.006,black,H,0,6)
+    }
+   }
   }
   b(0,2.228,.065,1.014,.259,.062,rubber,.021)
   L(deck?'drive04':'drive03',0,2.228,.0964,.958,.212)
@@ -2151,7 +2172,7 @@ function machinery(){
  for(let i=0;i<3;i++)for(let j=0;j<3;j++){
   if(i===1&&j===1)continue
   const w=bounds[i+1]-bounds[i],d=rows[j+1]-rows[j]
-  b(bounds[i]+w/2,2.88,rows[j]+d/2,w,.15,d,base)
+  b(bounds[i]+w/2,2.875,rows[j]+d/2,w,.15,d,base)
  }
  b(0,-.078,-5.5,4.7,.095,7.4,black)
  for(let i=0;i<4;i++)for(let j=0;j<8;j++){
@@ -2226,14 +2247,23 @@ function machinery(){
     b(x,y,.865,.136,.092,.032,steel,.009)
     bolts(x,y,.881,.085,.043)
    }
+   c(x,1.3,.517,.348,.062,alloy,0,0,32)
+   b(x,1.3,.834,.32,.19,.036,base,.008)
+   for(const s of sides)b(x+s*.155,1.3,.816,.042,.168,.076,steel,.006)
    b(x,1.3,.864,.382,.267,.032,black,.009)
    L(x<0?'flowA':'flowB',x,1.3,.8805,.359,.245)
    for(const s of sides)c(x+s*.43,1.31,.432,.038,1.964,alloy)
   }
   for(let i=0;i<2;i++){
    const y=.69+i*.714
-   T([[-.65,y,.517],[-.65,y,.738],[.65,y,.738],[.65,y,.517]],.058,steel,.08)
-   c(0,y,.738,.084,.144,i?ochre:teal,0,H)
+   for(const s of sides){
+    c(s*.378,y,.738,.076,.125,blue,0,H,20)
+    c(s*.318,y,.738,.092,.024,alloy,0,H,20)
+    c(s*.304,y,.738,.085,.008,rubber,0,H,20)
+    c(s*.074,y,.738,.079,.012,alloy,0,H,20)
+   }
+   c(0,y,.738,.058,.616,steel,0,H,20,.058,6)
+   c(0,y,.738,.084,.144,i?ochre:teal,0,H,24)
   }
   b(0,2.364,.44,2.36,.183,.48,blue,.014)
   b(0,2.264,.63,2.137,.026,.069,cool)
@@ -2253,7 +2283,10 @@ function machinery(){
    c(x,1.17,.588,.11,.056,alloy,H)
    c(x,1.17,.617,.087,.009,black,H)
    b(x,1.17,.63,.123,.016,.014,gold,0,0,0,(i-1.35)*.38)
+   c(x,1.445,.36,.112,.054,alloy,0,0,20)
+   b(x,1.445,.436,.148,.058,.058,base,.006)
    b(x,1.445,.479,.178,.076,.032,ceramic)
+   L('valve'+i,x,1.445,.4955,.162,.064)
   }
   for(const y of [.159,2.311])c(0,y,.345,.149,2.077,steel,0,H)
   b(0,1.743,.533,1.91,.158,.085,steel,.013)
