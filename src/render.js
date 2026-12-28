@@ -431,18 +431,20 @@ export async function setup(canvas){
  const scene=new T.Scene()
  const layers=Array.from({length:32},()=>new T.Group())
  scene.add(...layers)
- const mark=new Image();mark.src='/mark.svg'
+ const base=import.meta.env.BASE_URL
+ const asset=p=>base==='/'?p:base+p.slice(1)
+ const mark=new Image();mark.src=asset('/mark.svg')
  const [meta,raw,map,environment,packed]=await Promise.all([
-  fetch('/manifest.json').then(r=>r.json()),
-  fetch('/hull.bin').then(r=>new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()),
-  fetch('/light.png').then(r=>r.blob()).then(async blob=>{
+  fetch(asset('/manifest.json')).then(r=>r.json()),
+  fetch(asset('/hull.bin')).then(r=>new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()),
+  fetch(asset('/light.png')).then(r=>r.blob()).then(async blob=>{
    // Alpha is data. Premultiplication would destroy dim irradiance samples.
    const bitmap=await createImageBitmap(blob,{premultiplyAlpha:'none',colorSpaceConversion:'none'})
    const atlas=new T.Texture(bitmap)
    atlas.needsUpdate=true
    return atlas
-  }),new T.TextureLoader().loadAsync('/probes.png'),
-  fetch('/finishes.bin').then(r=>new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()),mark.decode(),
+  }),new T.TextureLoader().loadAsync(asset('/probes.png')),
+  fetch(asset('/finishes.bin')).then(r=>new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()),mark.decode(),
   document.fonts.load('400 24px "Russo One"','ABCD'),document.fonts.load('500 16px "IBM Plex Mono"','ABCD')
  ])
  const wear=surfaceNoise(),textures=finishes(packed)
