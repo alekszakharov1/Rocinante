@@ -110,7 +110,9 @@ export function storage(scene,labels){
    const g=new T.BufferGeometry()
    for(const [name,size,start] of [['position',3,0],['normal',3,3],['uv',2,6],['finish',4,8],['boundary',4,12]])
     g.setAttribute(name,new T.InterleavedBufferAttribute(buf,size,start))
-   moving[i].add(new T.Mesh(g,i<10?mess:mat))
+   const front=new T.Mesh(g,i<10?mess:mat)
+   front.renderOrder=-1
+   moving[i].add(front)
   }
   fronts.length=0
   for(let i=0;i<5;i++)populate(i)

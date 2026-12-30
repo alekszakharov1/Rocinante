@@ -434,14 +434,20 @@ function hullShader(map,environment,surfaces,wear,galley=false){
 `
  })
 }
+const haloTrim=.78
 function haloMap(){
  const cn=document.createElement('canvas');cn.width=cn.height=128
  const ctx=cn.getContext('2d'),g=ctx.createRadialGradient(64,64,0,64,64,64)
- for(let i=0;i<=10;i++)g.addColorStop(i/10,'rgba(255,255,255,'+(.26*(1-i/10)**3+.18*(1-i/10)**8)+')')
+ for(let i=0;i<=20;i++){
+  const t=i/20,u=t*haloTrim
+  const a=Math.max(0,.26*(1-u)**3+.18*(1-u)**8-.0028*t*t)
+  g.addColorStop(t,'rgba(255,255,255,'+a.toFixed(5)+')')
+ }
  ctx.fillStyle=g;ctx.fillRect(0,0,128,128);return new T.CanvasTexture(cn)
 }
 export async function setup(canvas){
  const renderer=new T.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance'})
+ renderer.setOpaqueSort((a,b)=>a.groupOrder-b.groupOrder||a.renderOrder-b.renderOrder||(a.object.userData.dist??0)-(b.object.userData.dist??0)||a.material.id-b.material.id||a.id-b.id)
  const camera=new T.PerspectiveCamera(67,1,.028,24)
  const scene=new T.Scene()
  const layers=Array.from({length:32},()=>new T.Group())
@@ -527,12 +533,18 @@ export async function setup(canvas){
   geometry.computeVertexNormals()
   layers[k].add(new T.Mesh(geometry,ink))
  }
- const glow=haloMap(),halos=[]
+ const glow=haloMap(),halos=[],haloMats=new Map()
  for(const [x,y,z,r,g,b,size] of meta.halos){
   const color=new T.Color(r,g,b).multiplyScalar(1/Math.max(r,g,b))
-  const sprite=new T.Sprite(new T.SpriteMaterial({map:glow,color,depthWrite:false,blending:T.AdditiveBlending}))
-  halos.push([sprite, r>b? .54:.26])
-  sprite.scale.setScalar(size*3.09);sprite.position.set(x,y+.045,z)
+  const night=r>b?.54:.26,mKey=color.getHexString()+night
+  let spriteMat=haloMats.get(mKey)
+  if(!spriteMat){
+   spriteMat=new T.SpriteMaterial({map:glow,color,depthWrite:false,blending:T.AdditiveBlending})
+   haloMats.set(mKey,spriteMat)
+   halos.push([spriteMat,night])
+  }
+  const sprite=new T.Sprite(spriteMat)
+  sprite.scale.setScalar(size*3.09*haloTrim);sprite.position.set(x,y+.045,z)
   layers[y< -3.42?29:y>3.1?13:y<-.14?1:0].add(sprite)
  }
  // The large, opaque surfaces of the current deck provide early depth
@@ -551,7 +563,7 @@ export async function setup(canvas){
     a.fromBufferAttribute(p,u)
     b.fromBufferAttribute(p,v).sub(a)
     c.fromBufferAttribute(p,w).sub(a)
-    if(b.cross(c).lengthSq()<(k===2?.00012:.007))continue
+    if(b.cross(c).lengthSq()<(k===2?.00012:.00045))continue
     for(const i of [u,v,w]){
      const x=p.getX(i),y=p.getY(i),z=p.getZ(i)
      const key=x+','+y+','+z
@@ -585,6 +597,7 @@ export async function setup(canvas){
  const rim=[[-1,-1],[1,-1],[1,1],[-1,1]]
  const planes=rim.map(()=>new T.Plane())
  const corners=rim.map(()=>new T.Vector3())
+ const triA=new T.Vector3(),triB=new T.Vector3(),triC=new T.Vector3()
  for(const layer of hullLayers.map(k=>layers[k])){
   for(const mesh of layer.children){
    mesh.updateMatrix()
@@ -595,13 +608,22 @@ export async function setup(canvas){
     continue
    }
    indexFacing(mesh)
+   const p=mesh.geometry.attributes.position,idx=mesh.geometry.index
+   if(p.count===4&&mesh.material.side===T.FrontSide){
+    triA.fromBufferAttribute(p,idx?idx.getX(0):0).applyMatrix4(mesh.matrix)
+    triB.fromBufferAttribute(p,idx?idx.getX(1):1).applyMatrix4(mesh.matrix).sub(triA)
+    triC.fromBufferAttribute(p,idx?idx.getX(2):2).applyMatrix4(mesh.matrix).sub(triA)
+    triB.cross(triC).normalize()
+    mesh.userData.front=[triB.x,triB.y,triB.z,triB.dot(triA)-1e-4]
+   }
    mesh.geometry.computeBoundingBox()
    mesh.userData.bounds=mesh.geometry.boundingBox.clone().applyMatrix4(mesh.matrix)
+   mesh.userData.centre=mesh.userData.bounds.getCenter(new T.Vector3())
   }
  }
- // Local bounding boxes for auxiliary moving layers (doors, gates, panels, hatch covers).
+ // Local bounding boxes for auxiliary moving layers (doors, lift, gates, panels, hatch covers).
  const auxBounds=new Map(),tmpBox=new T.Box3()
- for(const k of [2,3,4,5,7,8,9,10,11,12,14,15,16,17,18,19,20,21,22,23,24,26,28,30,31]){
+ for(const k of [2,3,4,5,6,7,8,9,10,11,12,14,15,16,17,18,19,20,21,22,23,24,26,28,30,31]){
   const grp=layers[k]
   grp.updateMatrixWorld(true)
   const b=new T.Box3().setFromObject(grp,true)
@@ -693,6 +715,8 @@ export async function setup(canvas){
  function updateDecks(hatch,upperHatch,riding){
   const eye=camera.position
   lastEye.copy(eye)
+  const currentDeck=eye.y< -3.35?3:eye.y<-.12?1:eye.y>3.08?2:0
+  const currentHull=hullLayers[currentDeck]
   activePartitions[0].length=activePartitions[1].length=activePartitions[13].length=0
   for(const p of partitions){
    p.active=eye.y>p.y+.01&&eye.y<p.y+2.82&&Math.abs(eye.z-p.z)>.22
@@ -743,6 +767,7 @@ export async function setup(canvas){
     if(ok)clipPlanes(eye,e.aperture.centre,e.aperture.corners,e.aperture.planes)
    }
   }
+  const checkPortal=(currentDeck===0&&eye.z>.22)||(currentDeck===1&&eye.z>3.51)
   for(const k of hullLayers){
    // The machinery space has an opaque cover. Only its shaft connects to 04.
    const below=eye.y< -3.35
@@ -759,23 +784,39 @@ export async function setup(canvas){
     const dx=open?.83:.26,dz=open?.73:.26
     rim.forEach(([x,z],i)=>corners[i].set(centre.x+x*dx,centre.y,centre.z+z*dz))
     opening.setFromPoints(corners)
-    layers[k].visible=frustum.intersectsBox(opening)
+    layers[k].visible=frustum.intersectsBox(opening)&&(!checkPortal||plantOpen||boxVisibleByPortals(currentHull,opening))
     if(!layers[k].visible)continue
     clipPlanes(eye,centre,corners,planes)
+    const list=activePartitions[k]
+    for(const p of partitions){
+     if(p.layer!==k||Math.abs(eye.z-p.z)<=.22||(eye.z-p.z)*(-3.31-p.z)<=0)continue
+     p.dist=Math.abs(eye.z-p.z)
+     list.push(p)
+    }
+    list.sort((a,b)=>a.dist-b.dist)
+    for(const p of list){
+     for(const aperture of p.windows){
+      if(aperture.door!==undefined&&currentPrivacy[aperture.door]===0){aperture.inView=false;continue}
+      const ok=frustum.intersectsBox(aperture.box)&&!planes.some(pl=>outside(pl,aperture.box))
+      aperture.inView=ok
+      if(ok)clipPlanes(eye,aperture.centre,aperture.corners,aperture.planes)
+     }
+    }
    }else layers[k].visible=true
    for(const mesh of layers[k].children){
-    const bounds=mesh.userData.bounds
-    mesh.visible=frustum.intersectsBox(bounds)&&(!opposite||!planes.some(p=>outside(p,bounds)))
-    if(!mesh.visible)continue
-    if(!boxVisibleByPortals(k,bounds)){
+    const front=mesh.userData.front
+    if(front&&eye.x*front[0]+eye.y*front[1]+eye.z*front[2]<=front[3]){
      mesh.visible=false
      continue
     }
+    const bounds=mesh.userData.bounds
+    mesh.visible=frustum.intersectsBox(bounds)&&(!opposite||!planes.some(p=>outside(p,bounds)))&&boxVisibleByPortals(k,bounds)
+    if(!mesh.visible)continue
+    if(mesh.userData.centre)mesh.userData.dist=eye.distanceToSquared(mesh.userData.centre)
     mesh.userData.faceEye?.(eye,frustum,camera)
    }
   }
   // Prune dependent moving layers and lockers using the same portal cones.
-  const currentDeck=eye.y< -3.35?3:eye.y<-.12?1:eye.y>3.08?2:0
   const pruneAux=(k,hostLayer)=>{
    if(!layers[k].visible||plantOpen)return
    if(hostLayer>=0&&!layers[hostLayer].visible){layers[k].visible=false;return}
@@ -788,6 +829,7 @@ export async function setup(canvas){
   pruneAux(2,1)
   airlockDepth.visible=layers[2].visible
   pruneAux(5,1)
+  pruneAux(6,riding||currentDeck===3?-1:currentHull)
   pruneAux(11,0);pruneAux(12,1)
   for(const [d,host] of hullLayers.slice(0,3).entries()){
    pruneAux(gateLayers[d],host);pruneAux(gateLayers[d]+1,host)
@@ -796,10 +838,11 @@ export async function setup(canvas){
    for(const sign of side?[side]:[-1,1])pruneAux(layer+Number(sign>0),hullLayers[deck])
   })
   pruneAux(28,13)
+  const shaftHost=riding||hatch>0||upperHatch>0||currentDeck===3?-1:currentHull
   if(currentDeck===2&&!layers[0].visible&&!riding)layers[3].visible=layers[4].visible=false
-  else{pruneAux(3,-1);pruneAux(4,-1)}
+  else{pruneAux(3,shaftHost);pruneAux(4,shaftHost)}
   if(currentDeck===1&&!layers[0].visible&&!riding)layers[14].visible=layers[17].visible=false
-  else{pruneAux(14,-1);pruneAux(17,-1)}
+  else{pruneAux(14,shaftHost);pruneAux(17,shaftHost)}
   pruneAux(30,-1);pruneAux(31,-1)
   lockers.update(layers,currentSlot,currentExt,boxVisible)
  }
@@ -839,7 +882,7 @@ export async function setup(canvas){
   if(watch!==previousWatch){
    previousWatch=watch
    mat.uniforms.watch.value=mess.uniforms.watch.value=watch
-   for(const [sprite,night] of halos)sprite.material.opacity=1-watch*(1-night)
+   for(const [spriteMat,night] of halos)spriteMat.opacity=1-watch*(1-night)
    for(const [m,base] of transfers)m.color.copy(base).multiplyScalar(1-.48*watch)
   }
   if(needsResize){resize();needsResize=false}

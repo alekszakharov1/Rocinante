@@ -26,4 +26,4 @@ if not Path('public/compare/10.6/index.html').exists():script('compare8','--stag
 if not Path('public/compare/10.7/index.html').exists():script('compare-lens')
 if not Path('public/compare/10.8/index.html').exists():script('compare8','--stage','10.8')
 script('compare8','--stage','10.9')
-script('standalone','rocinante-v11.5.html')
+script('standalone','rocinante-v11.6.html')
